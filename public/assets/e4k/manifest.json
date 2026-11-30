@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "loaderVersion": "4145051",
-  "itemVersion": "789.RC.01",
+  "loaderVersion": "4146033",
+  "itemVersion": "790.RC.03",
   "resolution": "x768",
   "folders": [
     "Buildings",
@@ -11,12 +11,12 @@
     "WorldmapObjects"
   ],
   "packages": [
-    "https://media-s3.goodgamestudios.com/loader/4145051/itemAssets/package_0_x768.ggs",
-    "https://media-s3.goodgamestudios.com/loader/4145051/itemAssets/package_1_x768.ggs",
-    "https://media-s3.goodgamestudios.com/loader/4145051/itemAssets/package_2_x768.ggs"
+    "https://media-s3.goodgamestudios.com/loader/4146033/itemAssets/package_0_x768.ggs",
+    "https://media-s3.goodgamestudios.com/loader/4146033/itemAssets/package_1_x768.ggs",
+    "https://media-s3.goodgamestudios.com/loader/4146033/itemAssets/package_2_x768.ggs"
   ],
-  "count": 3645,
-  "bytes": 50519139,
+  "count": 3786,
+  "bytes": 56266220,
   "assets": [
     {
       "path": "BuildingSkins/AnniversaryBWorkshop/AnniversaryBWorkshop.png",
@@ -1235,6 +1235,14 @@
       "sha256": "1cc199d18954a78c311acc67538ccbba1e3be5fe85beb09936670665fe103caf"
     },
     {
+      "path": "BuildingSkins/fortressRaider/fortressRaider.png",
+      "file": "files/37183e0e258547a968dd781bfa39820b375503085cff11699c236f1c1da3e00c.png",
+      "package": 0,
+      "bytes": 118266,
+      "crc32": 1783372093,
+      "sha256": "37183e0e258547a968dd781bfa39820b375503085cff11699c236f1c1da3e00c"
+    },
+    {
       "path": "BuildingSkins/giantsForestWoodcutter/giantsForestWoodcutter.png",
       "file": "files/8ec3936d553e22672c2591d79fe0b42b95f0b299193750c063a8c1ef7e527a71.png",
       "package": 0,
@@ -1297,6 +1305,30 @@
       "bytes": 27869,
       "crc32": 768665238,
       "sha256": "aee6d849e71e36bdacc791ec6b3b4e37f7c8bc6f0fc100ac060329f75e523d7d"
+    },
+    {
+      "path": "BuildingSkins/jadeDrillmaster/jadeDrillmaster.png",
+      "file": "files/2dc9c453f9b2101b69149a63f3e9bf4dfa2c1a3c0c0aba1e3c4766980b0ebd44.png",
+      "package": 0,
+      "bytes": 129165,
+      "crc32": 1993047358,
+      "sha256": "2dc9c453f9b2101b69149a63f3e9bf4dfa2c1a3c0c0aba1e3c4766980b0ebd44"
+    },
+    {
+      "path": "BuildingSkins/jadeEmperorHall/jadeEmperorHall.png",
+      "file": "files/e069c74b29237fd06ba27a38a813b3099f6b17892bd6c1431487908d3bce9bfe.png",
+      "package": 0,
+      "bytes": 107403,
+      "crc32": 3405473855,
+      "sha256": "e069c74b29237fd06ba27a38a813b3099f6b17892bd6c1431487908d3bce9bfe"
+    },
+    {
+      "path": "BuildingSkins/jadeHarvestHall/jadeHarvestHall.png",
+      "file": "files/0e9310a31fd670b88c727402ad9b9e91fa8c376266206b435dc8862a7ea37801.png",
+      "package": 0,
+      "bytes": 111684,
+      "crc32": 407632040,
+      "sha256": "0e9310a31fd670b88c727402ad9b9e91fa8c376266206b435dc8862a7ea37801"
     },
     {
       "path": "BuildingSkins/mistwoodBarracks/mistwoodBarracks.png",
@@ -1569,6 +1601,14 @@
       "bytes": 16499,
       "crc32": 2155036491,
       "sha256": "ac9fa899635da7d2bd46d3889bf4f71e50236e7c1f1e6cfa69ce315e94ade638"
+    },
+    {
+      "path": "BuildingSkins/statuetteWarden/statuetteWarden.png",
+      "file": "files/d90f22ef19b7c87fda286e0d042970dd3bb40a8dc325b5ee57f283b29bfdf790.png",
+      "package": 0,
+      "bytes": 115316,
+      "crc32": 4187359572,
+      "sha256": "d90f22ef19b7c87fda286e0d042970dd3bb40a8dc325b5ee57f283b29bfdf790"
     },
     {
       "path": "BuildingSkins/theBrokenEggDefWorkshop/theBrokenEggDefWorkshop.png",
@@ -3843,6 +3883,30 @@
       "sha256": "6a9d4dad3c49c4a63fc9911b7056f95109f96a5044ad840a67611d04ea7b1825"
     },
     {
+      "path": "Buildings/Deco/Deco_Building_ExaltedGreenImperialJadePagoda/Deco_Building_ExaltedGreenImperialJadePagoda.png",
+      "file": "files/84e57954462138ad46bcc1860110d55d71c5a6b60618813de925282922f5e282.png",
+      "package": 0,
+      "bytes": 525902,
+      "crc32": 3008887797,
+      "sha256": "84e57954462138ad46bcc1860110d55d71c5a6b60618813de925282922f5e282"
+    },
+    {
+      "path": "Buildings/Deco/Deco_Building_ExaltedGreenJadeCaravanserai/Deco_Building_ExaltedGreenJadeCaravanserai.png",
+      "file": "files/98ea616294c76a902ddb03db85a621aec331aa297b02e121db421759094d95bd.png",
+      "package": 0,
+      "bytes": 336006,
+      "crc32": 2015432769,
+      "sha256": "98ea616294c76a902ddb03db85a621aec331aa297b02e121db421759094d95bd"
+    },
+    {
+      "path": "Buildings/Deco/Deco_Building_ExaltedGreenJadeShrine/Deco_Building_ExaltedGreenJadeShrine.png",
+      "file": "files/6f6daf16b268c0f0f97c78d99ec0265e941f1add4cc96858945f8e6009464213.png",
+      "package": 0,
+      "bytes": 89095,
+      "crc32": 3034590209,
+      "sha256": "6f6daf16b268c0f0f97c78d99ec0265e941f1add4cc96858945f8e6009464213"
+    },
+    {
       "path": "Buildings/Deco/Deco_Building_ExaltedGreenJestersMask/Deco_Building_ExaltedGreenJestersMask.png",
       "file": "files/b271b2cec6d9230cd2a15c5ee397ceb05b07c42288dde41d93ce00375d3bc9de.png",
       "package": 0,
@@ -4395,6 +4459,30 @@
       "sha256": "59c6cc7b9faf3e3d6f8a7320245872e9a053c416abe4b8f8036e63afdb6da7e1"
     },
     {
+      "path": "Buildings/Deco/Deco_Building_ExaltedPurpleImperialJadePagoda/Deco_Building_ExaltedPurpleImperialJadePagoda.png",
+      "file": "files/a3150c5ce8f4d5130e8d90cd804bd0bcaadc06c625dc8e530f32a35fea31fc07.png",
+      "package": 0,
+      "bytes": 526568,
+      "crc32": 273705907,
+      "sha256": "a3150c5ce8f4d5130e8d90cd804bd0bcaadc06c625dc8e530f32a35fea31fc07"
+    },
+    {
+      "path": "Buildings/Deco/Deco_Building_ExaltedPurpleJadeCaravanserai/Deco_Building_ExaltedPurpleJadeCaravanserai.png",
+      "file": "files/6f8b8a084cd6f2fa30b7477d3c32971e0a6f7493ebcd207e4f2d716c55af3404.png",
+      "package": 0,
+      "bytes": 336527,
+      "crc32": 3081633270,
+      "sha256": "6f8b8a084cd6f2fa30b7477d3c32971e0a6f7493ebcd207e4f2d716c55af3404"
+    },
+    {
+      "path": "Buildings/Deco/Deco_Building_ExaltedPurpleJadeShrine/Deco_Building_ExaltedPurpleJadeShrine.png",
+      "file": "files/f5df5dc8543066048e1629500b1e34c51154daec7ed5ffb321ccd303e0395c9d.png",
+      "package": 0,
+      "bytes": 87966,
+      "crc32": 2062808616,
+      "sha256": "f5df5dc8543066048e1629500b1e34c51154daec7ed5ffb321ccd303e0395c9d"
+    },
+    {
       "path": "Buildings/Deco/Deco_Building_ExaltedPurpleKegForest/Deco_Building_ExaltedPurpleKegForest.png",
       "file": "files/82fb9489bdcd13d67118bb2f5767e664757b72499de13f097b0fbdfebbd3cdbf.png",
       "package": 0,
@@ -4873,6 +4961,30 @@
       "bytes": 30338,
       "crc32": 3566399865,
       "sha256": "f35deaa377f044278e562d9a8fc4eab5854e9f180b7a343f6f9c71a935a7fd7e"
+    },
+    {
+      "path": "Buildings/Deco/Deco_Building_ExaltedRedImperialJadePagoda/Deco_Building_ExaltedRedImperialJadePagoda.png",
+      "file": "files/af318c7b81ddc24a453d6f02b38ad1d00b1fd39b8f2dd0da097c9efe55ada9e1.png",
+      "package": 0,
+      "bytes": 526629,
+      "crc32": 223823835,
+      "sha256": "af318c7b81ddc24a453d6f02b38ad1d00b1fd39b8f2dd0da097c9efe55ada9e1"
+    },
+    {
+      "path": "Buildings/Deco/Deco_Building_ExaltedRedJadeCaravanserai/Deco_Building_ExaltedRedJadeCaravanserai.png",
+      "file": "files/f02e066897e8974735f6e54d8505c679df51268d0cca821d7cfc11906f4b268a.png",
+      "package": 0,
+      "bytes": 335439,
+      "crc32": 3808254631,
+      "sha256": "f02e066897e8974735f6e54d8505c679df51268d0cca821d7cfc11906f4b268a"
+    },
+    {
+      "path": "Buildings/Deco/Deco_Building_ExaltedRedJadeShrine/Deco_Building_ExaltedRedJadeShrine.png",
+      "file": "files/dc2de93963804a1aa6be9c70eb9fd4c59dd87d725d68d5f411549cfda1d7db74.png",
+      "package": 0,
+      "bytes": 87523,
+      "crc32": 2479063450,
+      "sha256": "dc2de93963804a1aa6be9c70eb9fd4c59dd87d725d68d5f411549cfda1d7db74"
     },
     {
       "path": "Buildings/Deco/Deco_Building_ExaltedRedKegForest/Deco_Building_ExaltedRedKegForest.png",
@@ -7267,12 +7379,36 @@
       "sha256": "70c2fa721422a9b8edfd1ad937ebea84211402955731cfa21797578f7c733a9a"
     },
     {
+      "path": "Buildings/Deco/Deco_Building_exaltedKingsCrypt/Deco_Building_exaltedKingsCrypt.png",
+      "file": "files/cb067b6f3137b5119c3654111f78990e571d1d6a120329c338ab0f0bb4a7f389.png",
+      "package": 0,
+      "bytes": 146868,
+      "crc32": 80411233,
+      "sha256": "cb067b6f3137b5119c3654111f78990e571d1d6a120329c338ab0f0bb4a7f389"
+    },
+    {
       "path": "Buildings/Deco/Deco_Building_exaltedLivestockHut/Deco_Building_exaltedLivestockHut.png",
       "file": "files/1203bd31ca70eddbadb64cf9cd1c8cbef58e7822adba2287e9ee3d916b30f35a.png",
       "package": 0,
       "bytes": 22158,
       "crc32": 1120618135,
       "sha256": "1203bd31ca70eddbadb64cf9cd1c8cbef58e7822adba2287e9ee3d916b30f35a"
+    },
+    {
+      "path": "Buildings/Deco/Deco_Building_exaltedSagaoftheTerrorBird/Deco_Building_exaltedSagaoftheTerrorBird.png",
+      "file": "files/3a4a2cfb5b156717b680048034c03a9087d3c627367f3c10251921386599fc07.png",
+      "package": 0,
+      "bytes": 121222,
+      "crc32": 158415583,
+      "sha256": "3a4a2cfb5b156717b680048034c03a9087d3c627367f3c10251921386599fc07"
+    },
+    {
+      "path": "Buildings/Deco/Deco_Building_exaltedScorpionTemple/Deco_Building_exaltedScorpionTemple.png",
+      "file": "files/db7e575a5c3dc157e230b7735c23f4a86de90bdb5020d34d31a87c2db19aff06.png",
+      "package": 0,
+      "bytes": 62829,
+      "crc32": 948519650,
+      "sha256": "db7e575a5c3dc157e230b7735c23f4a86de90bdb5020d34d31a87c2db19aff06"
     },
     {
       "path": "Buildings/Deco/Deco_Building_exaltedShabbyLivestockHut/Deco_Building_exaltedShabbyLivestockHut.png",
@@ -7289,6 +7425,14 @@
       "bytes": 22158,
       "crc32": 1120618135,
       "sha256": "1203bd31ca70eddbadb64cf9cd1c8cbef58e7822adba2287e9ee3d916b30f35a"
+    },
+    {
+      "path": "Buildings/Deco/Deco_Building_exaltedThroneoftheCommunity/Deco_Building_exaltedThroneoftheCommunity.png",
+      "file": "files/7ee008230af81024923b6146ee619777d645c5df9a9d4ec4456e6c2cc77fadba.png",
+      "package": 0,
+      "bytes": 73380,
+      "crc32": 2400092029,
+      "sha256": "7ee008230af81024923b6146ee619777d645c5df9a9d4ec4456e6c2cc77fadba"
     },
     {
       "path": "Buildings/Deco/Deco_Building_fieldOfGlory/Deco_Building_fieldOfGlory.png",
@@ -12531,6 +12675,198 @@
       "sha256": "d83b3646376211d74021c49fffd43d12c3af996433cba8608b8d01a47dc52373"
     },
     {
+      "path": "Equipment/Equipment/items_unique_1616.png",
+      "file": "files/67e4658a9aa9b949553e30820b4fd532bbd5961e2dd7d801ffb382f33f3b1cbe.png",
+      "package": 0,
+      "bytes": 2996,
+      "crc32": 1683842549,
+      "sha256": "67e4658a9aa9b949553e30820b4fd532bbd5961e2dd7d801ffb382f33f3b1cbe"
+    },
+    {
+      "path": "Equipment/Equipment/items_unique_1616_Shared.png",
+      "file": "files/eb45efba8cfc2fe0336c33fcb19cd0d9e23f5201def4672515a26455045ebcb1.png",
+      "package": 2,
+      "bytes": 19206,
+      "crc32": 3870771212,
+      "sha256": "eb45efba8cfc2fe0336c33fcb19cd0d9e23f5201def4672515a26455045ebcb1"
+    },
+    {
+      "path": "Equipment/Equipment/items_unique_1617.png",
+      "file": "files/27faa7160de10c574e1aa31c47e0c4ae7e1c8bee67cbd07aa062532e94529743.png",
+      "package": 0,
+      "bytes": 3310,
+      "crc32": 3676283118,
+      "sha256": "27faa7160de10c574e1aa31c47e0c4ae7e1c8bee67cbd07aa062532e94529743"
+    },
+    {
+      "path": "Equipment/Equipment/items_unique_1617_Shared.png",
+      "file": "files/344a78468f6b047e2856154581314262546ff2a3f6e3b1908ee7b91109eb49b2.png",
+      "package": 2,
+      "bytes": 19406,
+      "crc32": 199920432,
+      "sha256": "344a78468f6b047e2856154581314262546ff2a3f6e3b1908ee7b91109eb49b2"
+    },
+    {
+      "path": "Equipment/Equipment/items_unique_1618.png",
+      "file": "files/982ae4f83194b5237fb5f925d741c2568074f61a143694e848ce1df443a5b495.png",
+      "package": 0,
+      "bytes": 1995,
+      "crc32": 627398846,
+      "sha256": "982ae4f83194b5237fb5f925d741c2568074f61a143694e848ce1df443a5b495"
+    },
+    {
+      "path": "Equipment/Equipment/items_unique_1618_Shared.png",
+      "file": "files/b100aebefa0c73f5270e9f065efbfb9f4127826d847d6e324424f6a6074537c6.png",
+      "package": 2,
+      "bytes": 11171,
+      "crc32": 3350002372,
+      "sha256": "b100aebefa0c73f5270e9f065efbfb9f4127826d847d6e324424f6a6074537c6"
+    },
+    {
+      "path": "Equipment/Equipment/items_unique_1619.png",
+      "file": "files/9425f4205ea160a71cc362bc9faa0b1857a35028e687fd6716c1e48327c059e9.png",
+      "package": 0,
+      "bytes": 2302,
+      "crc32": 1093663895,
+      "sha256": "9425f4205ea160a71cc362bc9faa0b1857a35028e687fd6716c1e48327c059e9"
+    },
+    {
+      "path": "Equipment/Equipment/items_unique_1619_Shared.png",
+      "file": "files/32b4293e6af9c84b50cf83b359d62bc2ae7ae880b296f5edd559adafba173440.png",
+      "package": 2,
+      "bytes": 13614,
+      "crc32": 2559059109,
+      "sha256": "32b4293e6af9c84b50cf83b359d62bc2ae7ae880b296f5edd559adafba173440"
+    },
+    {
+      "path": "Equipment/Equipment/items_unique_1621.png",
+      "file": "files/44608d2ecf1075afbffcd161633244cf0fc6a9a929e7dee1f2c35495fbd52928.png",
+      "package": 0,
+      "bytes": 3036,
+      "crc32": 810144778,
+      "sha256": "44608d2ecf1075afbffcd161633244cf0fc6a9a929e7dee1f2c35495fbd52928"
+    },
+    {
+      "path": "Equipment/Equipment/items_unique_1621_Shared.png",
+      "file": "files/e12b7924dce948bd14e6eaa329fdef5d9ff4209ab48f667894eda5eea555e59d.png",
+      "package": 2,
+      "bytes": 18931,
+      "crc32": 101842453,
+      "sha256": "e12b7924dce948bd14e6eaa329fdef5d9ff4209ab48f667894eda5eea555e59d"
+    },
+    {
+      "path": "Equipment/Equipment/items_unique_1622.png",
+      "file": "files/6f4571a5ec3974fe3ac1476ee5925bdb4dd5826d7ec4025d605eabd76e6300cb.png",
+      "package": 0,
+      "bytes": 3387,
+      "crc32": 1472999037,
+      "sha256": "6f4571a5ec3974fe3ac1476ee5925bdb4dd5826d7ec4025d605eabd76e6300cb"
+    },
+    {
+      "path": "Equipment/Equipment/items_unique_1622_Shared.png",
+      "file": "files/a5d1686ae2c481daf43e255b911f9d3e10587125e422b53a5fe7e9e19cb4f473.png",
+      "package": 2,
+      "bytes": 19439,
+      "crc32": 2858291354,
+      "sha256": "a5d1686ae2c481daf43e255b911f9d3e10587125e422b53a5fe7e9e19cb4f473"
+    },
+    {
+      "path": "Equipment/Equipment/items_unique_1623.png",
+      "file": "files/7da123150adb478cc20ecbc6c9a05a71e884273456d72b2f9dc02e6874a4a409.png",
+      "package": 0,
+      "bytes": 1935,
+      "crc32": 266540203,
+      "sha256": "7da123150adb478cc20ecbc6c9a05a71e884273456d72b2f9dc02e6874a4a409"
+    },
+    {
+      "path": "Equipment/Equipment/items_unique_1623_Shared.png",
+      "file": "files/1c1ff3f4183097e33cc880f71c2c0f2d35aedacb8f04714cea42d67beac1c22f.png",
+      "package": 2,
+      "bytes": 11318,
+      "crc32": 3463969524,
+      "sha256": "1c1ff3f4183097e33cc880f71c2c0f2d35aedacb8f04714cea42d67beac1c22f"
+    },
+    {
+      "path": "Equipment/Equipment/items_unique_1624.png",
+      "file": "files/d195e96967061991bb3b7fd80b7fcd590c3075bf20442ea367266ca9f2567940.png",
+      "package": 0,
+      "bytes": 2330,
+      "crc32": 1345907226,
+      "sha256": "d195e96967061991bb3b7fd80b7fcd590c3075bf20442ea367266ca9f2567940"
+    },
+    {
+      "path": "Equipment/Equipment/items_unique_1624_Shared.png",
+      "file": "files/8e9b5455f64b9cccb46c928fab768f1cd27cd301d02ee5b742e0e8950a3d8071.png",
+      "package": 2,
+      "bytes": 13790,
+      "crc32": 4123492215,
+      "sha256": "8e9b5455f64b9cccb46c928fab768f1cd27cd301d02ee5b742e0e8950a3d8071"
+    },
+    {
+      "path": "Equipment/Equipment/items_unique_1626.png",
+      "file": "files/4bf31bf8ae3389af372dcc5f061c18d28e2ea3b64e4cc4ba5387e2d96c2a59f8.png",
+      "package": 0,
+      "bytes": 3173,
+      "crc32": 3725008962,
+      "sha256": "4bf31bf8ae3389af372dcc5f061c18d28e2ea3b64e4cc4ba5387e2d96c2a59f8"
+    },
+    {
+      "path": "Equipment/Equipment/items_unique_1626_Shared.png",
+      "file": "files/f1971e9dddfad8262e1fc925832b878d0d844ab2a788e9fb016af8968c2fe518.png",
+      "package": 2,
+      "bytes": 19565,
+      "crc32": 4004416598,
+      "sha256": "f1971e9dddfad8262e1fc925832b878d0d844ab2a788e9fb016af8968c2fe518"
+    },
+    {
+      "path": "Equipment/Equipment/items_unique_1627.png",
+      "file": "files/eef6d03dafa236f60b108eec2942931dcf3c0caf101b713df76866a91b66d1db.png",
+      "package": 0,
+      "bytes": 3776,
+      "crc32": 3237266196,
+      "sha256": "eef6d03dafa236f60b108eec2942931dcf3c0caf101b713df76866a91b66d1db"
+    },
+    {
+      "path": "Equipment/Equipment/items_unique_1627_Shared.png",
+      "file": "files/c9862f0283312542ff4128e3622a8f5f8c01e4ee25bdecd6e376ffa59759edb8.png",
+      "package": 2,
+      "bytes": 19645,
+      "crc32": 3805316956,
+      "sha256": "c9862f0283312542ff4128e3622a8f5f8c01e4ee25bdecd6e376ffa59759edb8"
+    },
+    {
+      "path": "Equipment/Equipment/items_unique_1628.png",
+      "file": "files/e248894cafcd9372bc68f9e3970ea02d253d24781d03d48b903d9ed7f9b1deab.png",
+      "package": 0,
+      "bytes": 1929,
+      "crc32": 1515969842,
+      "sha256": "e248894cafcd9372bc68f9e3970ea02d253d24781d03d48b903d9ed7f9b1deab"
+    },
+    {
+      "path": "Equipment/Equipment/items_unique_1628_Shared.png",
+      "file": "files/638d88a50f051504fac48965af7673ac178f4d531a78145d3a2075b8caaa90ed.png",
+      "package": 2,
+      "bytes": 11275,
+      "crc32": 4251327909,
+      "sha256": "638d88a50f051504fac48965af7673ac178f4d531a78145d3a2075b8caaa90ed"
+    },
+    {
+      "path": "Equipment/Equipment/items_unique_1629.png",
+      "file": "files/ae1ba0cf6a760757e8fbe5e43f6b04b381b1b83b567785944370bda4c8cdecad.png",
+      "package": 0,
+      "bytes": 2227,
+      "crc32": 2008012148,
+      "sha256": "ae1ba0cf6a760757e8fbe5e43f6b04b381b1b83b567785944370bda4c8cdecad"
+    },
+    {
+      "path": "Equipment/Equipment/items_unique_1629_Shared.png",
+      "file": "files/9077ad0dba3618cf045d1e617c8a60a60fc5eb6aeeb87c1a0c5d7b380e7f7596.png",
+      "package": 2,
+      "bytes": 13732,
+      "crc32": 1816167925,
+      "sha256": "9077ad0dba3618cf045d1e617c8a60a60fc5eb6aeeb87c1a0c5d7b380e7f7596"
+    },
+    {
       "path": "Equipment/Equipment/items_unique_17.png",
       "file": "files/caafb58b4065fef04b099efa6b0b8899fb120fadc658f40c73d694cf622e3558.png",
       "package": 1,
@@ -16811,6 +17147,390 @@
       "sha256": "7837a5eb0c0965059b0e559d6ca49b511139b2704539a2277ae337590d93ff69"
     },
     {
+      "path": "Equipment/EquipmentShared/items_unique_1616_Shared.png",
+      "file": "files/eb45efba8cfc2fe0336c33fcb19cd0d9e23f5201def4672515a26455045ebcb1.png",
+      "package": 2,
+      "bytes": 19206,
+      "crc32": 3870771212,
+      "sha256": "eb45efba8cfc2fe0336c33fcb19cd0d9e23f5201def4672515a26455045ebcb1"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1617_Shared.png",
+      "file": "files/344a78468f6b047e2856154581314262546ff2a3f6e3b1908ee7b91109eb49b2.png",
+      "package": 2,
+      "bytes": 19406,
+      "crc32": 199920432,
+      "sha256": "344a78468f6b047e2856154581314262546ff2a3f6e3b1908ee7b91109eb49b2"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1618_Shared.png",
+      "file": "files/b100aebefa0c73f5270e9f065efbfb9f4127826d847d6e324424f6a6074537c6.png",
+      "package": 2,
+      "bytes": 11171,
+      "crc32": 3350002372,
+      "sha256": "b100aebefa0c73f5270e9f065efbfb9f4127826d847d6e324424f6a6074537c6"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1619_Shared.png",
+      "file": "files/32b4293e6af9c84b50cf83b359d62bc2ae7ae880b296f5edd559adafba173440.png",
+      "package": 2,
+      "bytes": 13614,
+      "crc32": 2559059109,
+      "sha256": "32b4293e6af9c84b50cf83b359d62bc2ae7ae880b296f5edd559adafba173440"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1621_Shared.png",
+      "file": "files/e12b7924dce948bd14e6eaa329fdef5d9ff4209ab48f667894eda5eea555e59d.png",
+      "package": 2,
+      "bytes": 18931,
+      "crc32": 101842453,
+      "sha256": "e12b7924dce948bd14e6eaa329fdef5d9ff4209ab48f667894eda5eea555e59d"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1622_Shared.png",
+      "file": "files/a5d1686ae2c481daf43e255b911f9d3e10587125e422b53a5fe7e9e19cb4f473.png",
+      "package": 2,
+      "bytes": 19439,
+      "crc32": 2858291354,
+      "sha256": "a5d1686ae2c481daf43e255b911f9d3e10587125e422b53a5fe7e9e19cb4f473"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1623_Shared.png",
+      "file": "files/1c1ff3f4183097e33cc880f71c2c0f2d35aedacb8f04714cea42d67beac1c22f.png",
+      "package": 2,
+      "bytes": 11318,
+      "crc32": 3463969524,
+      "sha256": "1c1ff3f4183097e33cc880f71c2c0f2d35aedacb8f04714cea42d67beac1c22f"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1624_Shared.png",
+      "file": "files/8e9b5455f64b9cccb46c928fab768f1cd27cd301d02ee5b742e0e8950a3d8071.png",
+      "package": 2,
+      "bytes": 13790,
+      "crc32": 4123492215,
+      "sha256": "8e9b5455f64b9cccb46c928fab768f1cd27cd301d02ee5b742e0e8950a3d8071"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1626_Shared.png",
+      "file": "files/f1971e9dddfad8262e1fc925832b878d0d844ab2a788e9fb016af8968c2fe518.png",
+      "package": 2,
+      "bytes": 19565,
+      "crc32": 4004416598,
+      "sha256": "f1971e9dddfad8262e1fc925832b878d0d844ab2a788e9fb016af8968c2fe518"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1627_Shared.png",
+      "file": "files/c9862f0283312542ff4128e3622a8f5f8c01e4ee25bdecd6e376ffa59759edb8.png",
+      "package": 2,
+      "bytes": 19645,
+      "crc32": 3805316956,
+      "sha256": "c9862f0283312542ff4128e3622a8f5f8c01e4ee25bdecd6e376ffa59759edb8"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1628_Shared.png",
+      "file": "files/638d88a50f051504fac48965af7673ac178f4d531a78145d3a2075b8caaa90ed.png",
+      "package": 2,
+      "bytes": 11275,
+      "crc32": 4251327909,
+      "sha256": "638d88a50f051504fac48965af7673ac178f4d531a78145d3a2075b8caaa90ed"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1629_Shared.png",
+      "file": "files/9077ad0dba3618cf045d1e617c8a60a60fc5eb6aeeb87c1a0c5d7b380e7f7596.png",
+      "package": 2,
+      "bytes": 13732,
+      "crc32": 1816167925,
+      "sha256": "9077ad0dba3618cf045d1e617c8a60a60fc5eb6aeeb87c1a0c5d7b380e7f7596"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1654_Shared.png",
+      "file": "files/6f114c4895bdd0fe525d2988d5a9ec804c09974dc3ea8edbf2707ee1cbed5a20.png",
+      "package": 2,
+      "bytes": 19564,
+      "crc32": 4182082947,
+      "sha256": "6f114c4895bdd0fe525d2988d5a9ec804c09974dc3ea8edbf2707ee1cbed5a20"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1655_Shared.png",
+      "file": "files/be9fffcb182158ae9a57095bc9d30594ad04b1e79dcd480a6e8cd41cbe9af571.png",
+      "package": 2,
+      "bytes": 20768,
+      "crc32": 3647161084,
+      "sha256": "be9fffcb182158ae9a57095bc9d30594ad04b1e79dcd480a6e8cd41cbe9af571"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1656_Shared.png",
+      "file": "files/9c44406b445091502e1f6fbbb7a77667080140e1d91e1db06156a3d0662aa4b7.png",
+      "package": 2,
+      "bytes": 18726,
+      "crc32": 3170705630,
+      "sha256": "9c44406b445091502e1f6fbbb7a77667080140e1d91e1db06156a3d0662aa4b7"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1657_Shared.png",
+      "file": "files/120fada43df907c75e96b1e07aded850de8113dd32973c0542b197d1008e60ab.png",
+      "package": 2,
+      "bytes": 13023,
+      "crc32": 2420782050,
+      "sha256": "120fada43df907c75e96b1e07aded850de8113dd32973c0542b197d1008e60ab"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1659_Shared.png",
+      "file": "files/31e8a76df0db1aca697164cd5da31ac495161023a64690252daef2c5e06c03d6.png",
+      "package": 2,
+      "bytes": 19390,
+      "crc32": 2842700270,
+      "sha256": "31e8a76df0db1aca697164cd5da31ac495161023a64690252daef2c5e06c03d6"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1660_Shared.png",
+      "file": "files/291260d2953b1c183c209e3aa0f805387f53892f28be6e32488de585ea1dd696.png",
+      "package": 2,
+      "bytes": 20775,
+      "crc32": 1891187313,
+      "sha256": "291260d2953b1c183c209e3aa0f805387f53892f28be6e32488de585ea1dd696"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1661_Shared.png",
+      "file": "files/ec080e9e39b9a631ee669e79b647e7984698e0d73ee954b758d93862beb79f1d.png",
+      "package": 2,
+      "bytes": 18724,
+      "crc32": 3626778668,
+      "sha256": "ec080e9e39b9a631ee669e79b647e7984698e0d73ee954b758d93862beb79f1d"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1662_Shared.png",
+      "file": "files/49cb9edd7fcf8ee8e419472557f3b56c84ba0ea6fc6da4eb2b569014d8666dcf.png",
+      "package": 2,
+      "bytes": 13206,
+      "crc32": 1504884543,
+      "sha256": "49cb9edd7fcf8ee8e419472557f3b56c84ba0ea6fc6da4eb2b569014d8666dcf"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1664_Shared.png",
+      "file": "files/e9d82d8d362146e352fd90712c1eeb8c4c5476f1f476cc0d715e528d0477e427.png",
+      "package": 2,
+      "bytes": 19776,
+      "crc32": 959007654,
+      "sha256": "e9d82d8d362146e352fd90712c1eeb8c4c5476f1f476cc0d715e528d0477e427"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1665_Shared.png",
+      "file": "files/7b5a8650f089f80b62cfebd6c94b5a58f90ad8ed4a47a192bff0e8ed2c07c2aa.png",
+      "package": 2,
+      "bytes": 20813,
+      "crc32": 1178819545,
+      "sha256": "7b5a8650f089f80b62cfebd6c94b5a58f90ad8ed4a47a192bff0e8ed2c07c2aa"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1666_Shared.png",
+      "file": "files/11ec7d3e53bae887166369cc6d868a160437e7637fba4101750e275734aa71f2.png",
+      "package": 2,
+      "bytes": 18864,
+      "crc32": 2172632786,
+      "sha256": "11ec7d3e53bae887166369cc6d868a160437e7637fba4101750e275734aa71f2"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1667_Shared.png",
+      "file": "files/f3723ac3d3a2c4c653e35358920f2e22680f4027a6c571cc4c3c531710972643.png",
+      "package": 2,
+      "bytes": 12883,
+      "crc32": 2298897758,
+      "sha256": "f3723ac3d3a2c4c653e35358920f2e22680f4027a6c571cc4c3c531710972643"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1669_Shared.png",
+      "file": "files/1b367107b79fda1c526bad9d35572daa353dbfb8a4b488cb52b1cebf7686572f.png",
+      "package": 2,
+      "bytes": 18981,
+      "crc32": 2390927835,
+      "sha256": "1b367107b79fda1c526bad9d35572daa353dbfb8a4b488cb52b1cebf7686572f"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1670_Shared.png",
+      "file": "files/7aaa9d8b52c5375d29b846ce004208afb3da1dc2a0c425782c574a5a830a5dc6.png",
+      "package": 2,
+      "bytes": 21817,
+      "crc32": 380329359,
+      "sha256": "7aaa9d8b52c5375d29b846ce004208afb3da1dc2a0c425782c574a5a830a5dc6"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1671_Shared.png",
+      "file": "files/eb8f5525133e028802bda36e60928ef7fd135ff16adddfe01aced25e4e648df9.png",
+      "package": 2,
+      "bytes": 14944,
+      "crc32": 1553956593,
+      "sha256": "eb8f5525133e028802bda36e60928ef7fd135ff16adddfe01aced25e4e648df9"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1672_Shared.png",
+      "file": "files/0c4ef469b033c258ca3598f635041e5e6816a011d0f5c6fc4881800f7c69b203.png",
+      "package": 2,
+      "bytes": 16302,
+      "crc32": 3032256715,
+      "sha256": "0c4ef469b033c258ca3598f635041e5e6816a011d0f5c6fc4881800f7c69b203"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1674_Shared.png",
+      "file": "files/dfbb559e54b9ba1f18b723e88fe26daa4708fc8d1aa14dddb4d7b57e7a7f7fed.png",
+      "package": 2,
+      "bytes": 18794,
+      "crc32": 3684819172,
+      "sha256": "dfbb559e54b9ba1f18b723e88fe26daa4708fc8d1aa14dddb4d7b57e7a7f7fed"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1675_Shared.png",
+      "file": "files/5c15e1c1990e5b761033dc2c46de3307ea84ba9682dbe943eaa7d1b1859f6db7.png",
+      "package": 2,
+      "bytes": 21717,
+      "crc32": 3444272654,
+      "sha256": "5c15e1c1990e5b761033dc2c46de3307ea84ba9682dbe943eaa7d1b1859f6db7"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1676_Shared.png",
+      "file": "files/fef02bf173f4db9e95aa31aacf7b9365d91ff368932f5922fabde0d68a66d52f.png",
+      "package": 2,
+      "bytes": 14951,
+      "crc32": 1781821785,
+      "sha256": "fef02bf173f4db9e95aa31aacf7b9365d91ff368932f5922fabde0d68a66d52f"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1677_Shared.png",
+      "file": "files/e3a2e3d05115daaf57b906c4a840e94f749b8499897719c6f4293673dbef3662.png",
+      "package": 2,
+      "bytes": 16281,
+      "crc32": 1193040323,
+      "sha256": "e3a2e3d05115daaf57b906c4a840e94f749b8499897719c6f4293673dbef3662"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1679_Shared.png",
+      "file": "files/61339749bd2971f0ee880da48ed06cd76cb8a9029857cf4f78e0fbc25434f528.png",
+      "package": 2,
+      "bytes": 19118,
+      "crc32": 1101932325,
+      "sha256": "61339749bd2971f0ee880da48ed06cd76cb8a9029857cf4f78e0fbc25434f528"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1680_Shared.png",
+      "file": "files/22bb4bcb4979075f7d23912d51ed4e8e70a35b1dd55d6d3b6ee826ba0bdc6e71.png",
+      "package": 2,
+      "bytes": 21843,
+      "crc32": 2280479711,
+      "sha256": "22bb4bcb4979075f7d23912d51ed4e8e70a35b1dd55d6d3b6ee826ba0bdc6e71"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1681_Shared.png",
+      "file": "files/f6e407bc494ee79af4b1104739caaa1caa4518a2629438806a825382adfc6e90.png",
+      "package": 2,
+      "bytes": 14968,
+      "crc32": 2898462964,
+      "sha256": "f6e407bc494ee79af4b1104739caaa1caa4518a2629438806a825382adfc6e90"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1682_Shared.png",
+      "file": "files/e80354b8b954cb7e350ed956057aad13ae7d0a7bbf7947f2703408673bbecb13.png",
+      "package": 2,
+      "bytes": 16344,
+      "crc32": 4008877766,
+      "sha256": "e80354b8b954cb7e350ed956057aad13ae7d0a7bbf7947f2703408673bbecb13"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1693_Shared.png",
+      "file": "files/d4329763b483decab6adb9a552d937bd358d39d46c8cf0759b0d57b8f2149ccd.png",
+      "package": 2,
+      "bytes": 19482,
+      "crc32": 2323810226,
+      "sha256": "d4329763b483decab6adb9a552d937bd358d39d46c8cf0759b0d57b8f2149ccd"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1694_Shared.png",
+      "file": "files/caa81f91edbe6a3df1824c140d69d4a0e1618a99d604febf65af5ae50d225ada.png",
+      "package": 2,
+      "bytes": 19252,
+      "crc32": 3963571316,
+      "sha256": "caa81f91edbe6a3df1824c140d69d4a0e1618a99d604febf65af5ae50d225ada"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1695_Shared.png",
+      "file": "files/9838f5e94d60a1240ba708a9abc20d5c4d4f5b9c655c2af523bc8369e99e5137.png",
+      "package": 2,
+      "bytes": 12615,
+      "crc32": 2914926775,
+      "sha256": "9838f5e94d60a1240ba708a9abc20d5c4d4f5b9c655c2af523bc8369e99e5137"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1696_Shared.png",
+      "file": "files/7e5c06353bb2c8f3ba4e9fca0630aeed80f1515809f4796cafa355f9cb60afa8.png",
+      "package": 2,
+      "bytes": 16838,
+      "crc32": 1844135406,
+      "sha256": "7e5c06353bb2c8f3ba4e9fca0630aeed80f1515809f4796cafa355f9cb60afa8"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1698_Shared.png",
+      "file": "files/9518bfa0792448d5b73e587f5e7a132ca6c7c08b0ba6fb356fbf4783eb3e4376.png",
+      "package": 2,
+      "bytes": 19496,
+      "crc32": 2431036652,
+      "sha256": "9518bfa0792448d5b73e587f5e7a132ca6c7c08b0ba6fb356fbf4783eb3e4376"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1699_Shared.png",
+      "file": "files/83dbd432cde990ca6bbed283c8dcfe01ef118f5b17c70ff29604adaf565c3123.png",
+      "package": 2,
+      "bytes": 19345,
+      "crc32": 2654840373,
+      "sha256": "83dbd432cde990ca6bbed283c8dcfe01ef118f5b17c70ff29604adaf565c3123"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1700_Shared.png",
+      "file": "files/7eccc13ed4cc2839bb0b4e49351fa7f1c7b30bb3a99bcb301ec1468b8b8e1e17.png",
+      "package": 2,
+      "bytes": 12733,
+      "crc32": 3231822477,
+      "sha256": "7eccc13ed4cc2839bb0b4e49351fa7f1c7b30bb3a99bcb301ec1468b8b8e1e17"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1701_Shared.png",
+      "file": "files/d93b05b73481c13167e3cd588080aa279271bd8197db29a942f3a80fbb1964c7.png",
+      "package": 2,
+      "bytes": 16896,
+      "crc32": 135939063,
+      "sha256": "d93b05b73481c13167e3cd588080aa279271bd8197db29a942f3a80fbb1964c7"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1703_Shared.png",
+      "file": "files/644f5db6a5dca1f9dd14a3a2eb2fd2690143609e879cc19101667b0677f736fb.png",
+      "package": 2,
+      "bytes": 19734,
+      "crc32": 402925193,
+      "sha256": "644f5db6a5dca1f9dd14a3a2eb2fd2690143609e879cc19101667b0677f736fb"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1704_Shared.png",
+      "file": "files/cb23bf20995e895118d26d6b8b6ba530b229f16736ab8a3881115f9d64184a1a.png",
+      "package": 2,
+      "bytes": 19493,
+      "crc32": 594146255,
+      "sha256": "cb23bf20995e895118d26d6b8b6ba530b229f16736ab8a3881115f9d64184a1a"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1705_Shared.png",
+      "file": "files/2b6b2a9931c45f56e9724961c50c5662a8bc841b1e9a316dca48fc0526a0d46c.png",
+      "package": 2,
+      "bytes": 12604,
+      "crc32": 3392038398,
+      "sha256": "2b6b2a9931c45f56e9724961c50c5662a8bc841b1e9a316dca48fc0526a0d46c"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1706_Shared.png",
+      "file": "files/0b528dd3cadc57ae373647bb3acb6f25bae69002c018dd1b68e53b7840e107ea.png",
+      "package": 2,
+      "bytes": 16834,
+      "crc32": 291192166,
+      "sha256": "0b528dd3cadc57ae373647bb3acb6f25bae69002c018dd1b68e53b7840e107ea"
+    },
+    {
       "path": "Equipment/EquipmentShared/items_unique_2004_Shared.png",
       "file": "files/6a57bc1dac78d0e27adb50feb702c8f3f7d0ebe77913397307c1a6a7e96bff11.png",
       "package": 0,
@@ -18657,6 +19377,294 @@
       "bytes": 15084,
       "crc32": 2521675676,
       "sha256": "31a19c98b35bbe3c6558a43c67fdf7243f4d5c8516b36c441f5a88ba6ae14b94"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_539.png",
+      "file": "files/b678eafae700452f896362e7f68e3348c8fac9c5e2a2d5b23ce8a8c83831473a.png",
+      "package": 2,
+      "bytes": 14950,
+      "crc32": 307516543,
+      "sha256": "b678eafae700452f896362e7f68e3348c8fac9c5e2a2d5b23ce8a8c83831473a"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_540.png",
+      "file": "files/8b31ebfcaf112082bfcb6d07d7da23400f876c73b9f2f2c42ac3b06ad983dc4d.png",
+      "package": 2,
+      "bytes": 12503,
+      "crc32": 320899182,
+      "sha256": "8b31ebfcaf112082bfcb6d07d7da23400f876c73b9f2f2c42ac3b06ad983dc4d"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_541.png",
+      "file": "files/01fef79293a5245c1c37c0ba3d8766becb330816114a57a66c864c0ac67bb773.png",
+      "package": 2,
+      "bytes": 14389,
+      "crc32": 1529571560,
+      "sha256": "01fef79293a5245c1c37c0ba3d8766becb330816114a57a66c864c0ac67bb773"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_542.png",
+      "file": "files/fb6815012166a3b3c977683837a611d7e80d3b697a72eb7a5aaa032a9bc6ad6e.png",
+      "package": 2,
+      "bytes": 15747,
+      "crc32": 545436103,
+      "sha256": "fb6815012166a3b3c977683837a611d7e80d3b697a72eb7a5aaa032a9bc6ad6e"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_543.png",
+      "file": "files/feb055d973e1b290d8c669eeb528fcdb76ccf1bd7f7242dff9143ab6efaebb0a.png",
+      "package": 2,
+      "bytes": 15024,
+      "crc32": 4268037913,
+      "sha256": "feb055d973e1b290d8c669eeb528fcdb76ccf1bd7f7242dff9143ab6efaebb0a"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_544.png",
+      "file": "files/c9321a7fce702780d3d74e3db407beda9e20aa954f06845d8693a72a93461d24.png",
+      "package": 2,
+      "bytes": 12449,
+      "crc32": 1822120899,
+      "sha256": "c9321a7fce702780d3d74e3db407beda9e20aa954f06845d8693a72a93461d24"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_545.png",
+      "file": "files/7ea7c7d4e24cf563f156018b7c600f3cdcc03c8496693700a0f773649216f24b.png",
+      "package": 2,
+      "bytes": 14213,
+      "crc32": 1772962365,
+      "sha256": "7ea7c7d4e24cf563f156018b7c600f3cdcc03c8496693700a0f773649216f24b"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_546.png",
+      "file": "files/d515d25f57cd5f64dc1a61161699ff89fee1f9c6fbd138f64f88ab43c215c9e5.png",
+      "package": 2,
+      "bytes": 15483,
+      "crc32": 70355295,
+      "sha256": "d515d25f57cd5f64dc1a61161699ff89fee1f9c6fbd138f64f88ab43c215c9e5"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_547.png",
+      "file": "files/f4aad58107a8a21151120b7e2fe1fdd0d84190a922d6326c015ac99cd55da559.png",
+      "package": 2,
+      "bytes": 15182,
+      "crc32": 2925751799,
+      "sha256": "f4aad58107a8a21151120b7e2fe1fdd0d84190a922d6326c015ac99cd55da559"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_548.png",
+      "file": "files/03e4a77688b3e5da7d7ec2383d77ff8de074a3ad1c0b80d2b3811aab309e8197.png",
+      "package": 2,
+      "bytes": 12621,
+      "crc32": 1295961763,
+      "sha256": "03e4a77688b3e5da7d7ec2383d77ff8de074a3ad1c0b80d2b3811aab309e8197"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_549.png",
+      "file": "files/84bb0e9d3038e163b7df1ab9a0c1795739506ce1bef0a16e90443b4a1e8c98c7.png",
+      "package": 2,
+      "bytes": 14704,
+      "crc32": 1944388490,
+      "sha256": "84bb0e9d3038e163b7df1ab9a0c1795739506ce1bef0a16e90443b4a1e8c98c7"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_550.png",
+      "file": "files/13370861069c5ec7eefdb9b75756ac1eb0b16a32ec90ac8628cb1c51a36b10a7.png",
+      "package": 2,
+      "bytes": 16063,
+      "crc32": 2586951293,
+      "sha256": "13370861069c5ec7eefdb9b75756ac1eb0b16a32ec90ac8628cb1c51a36b10a7"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_551.png",
+      "file": "files/0c8d5985b92f9736586d85264e9d5603c0496c2b2b96c8ef2068fd79162fd8d8.png",
+      "package": 2,
+      "bytes": 19273,
+      "crc32": 3417632332,
+      "sha256": "0c8d5985b92f9736586d85264e9d5603c0496c2b2b96c8ef2068fd79162fd8d8"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_552.png",
+      "file": "files/eec0a254475c770f4995914fe83a3f036136cd894b4347d8da0594115ce9357d.png",
+      "package": 2,
+      "bytes": 10388,
+      "crc32": 1516391409,
+      "sha256": "eec0a254475c770f4995914fe83a3f036136cd894b4347d8da0594115ce9357d"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_553.png",
+      "file": "files/f1320f381944c805dc1c0c930b34767104080db1d666cd49c9ce18f4bf8583af.png",
+      "package": 2,
+      "bytes": 15791,
+      "crc32": 1223490579,
+      "sha256": "f1320f381944c805dc1c0c930b34767104080db1d666cd49c9ce18f4bf8583af"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_554.png",
+      "file": "files/6dcddd78e3211b6276afd5fbee71579cd49c09a71db86f8e4f743b51f39d2a48.png",
+      "package": 2,
+      "bytes": 18561,
+      "crc32": 1506103153,
+      "sha256": "6dcddd78e3211b6276afd5fbee71579cd49c09a71db86f8e4f743b51f39d2a48"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_555.png",
+      "file": "files/366db4fb5785e2dc3f389a6a8799bc50a8fd5915e14893510b3e5e431c7f8f82.png",
+      "package": 2,
+      "bytes": 19177,
+      "crc32": 4191382303,
+      "sha256": "366db4fb5785e2dc3f389a6a8799bc50a8fd5915e14893510b3e5e431c7f8f82"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_556.png",
+      "file": "files/0562c7707b07a7ae5c466e9262544663393d74b2d34c0aafdbb95498cbbbd785.png",
+      "package": 2,
+      "bytes": 10226,
+      "crc32": 359383526,
+      "sha256": "0562c7707b07a7ae5c466e9262544663393d74b2d34c0aafdbb95498cbbbd785"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_557.png",
+      "file": "files/e65b533d1dc581e88f423cc86fbda5f79b13d4aaab89d031a525127d0dd9db6f.png",
+      "package": 2,
+      "bytes": 15397,
+      "crc32": 894571643,
+      "sha256": "e65b533d1dc581e88f423cc86fbda5f79b13d4aaab89d031a525127d0dd9db6f"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_558.png",
+      "file": "files/6e9d14773ca6e70dfbb97a999999bcdc98a6e2ae0b1d9b6e0877d98b58991baf.png",
+      "package": 2,
+      "bytes": 17791,
+      "crc32": 1450805487,
+      "sha256": "6e9d14773ca6e70dfbb97a999999bcdc98a6e2ae0b1d9b6e0877d98b58991baf"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_559.png",
+      "file": "files/e5f04c234505f93a1652e7255fc49216493479952df1456448b6467c49e1f87c.png",
+      "package": 2,
+      "bytes": 19356,
+      "crc32": 2138716747,
+      "sha256": "e5f04c234505f93a1652e7255fc49216493479952df1456448b6467c49e1f87c"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_560.png",
+      "file": "files/8f45fa070548c5e14c0cd7bf8d173a5c5e21133ec18721cf86d4d81bba277848.png",
+      "package": 2,
+      "bytes": 10548,
+      "crc32": 2661419154,
+      "sha256": "8f45fa070548c5e14c0cd7bf8d173a5c5e21133ec18721cf86d4d81bba277848"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_561.png",
+      "file": "files/341fe44773b79718c885f2b50fc2820d5d7673c65d0fbf3ef022191e612861b3.png",
+      "package": 2,
+      "bytes": 15714,
+      "crc32": 332329129,
+      "sha256": "341fe44773b79718c885f2b50fc2820d5d7673c65d0fbf3ef022191e612861b3"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_562.png",
+      "file": "files/fb223ea3efb2643b876861a84371575738b93573bf678d1b61d9e35d901a7739.png",
+      "package": 2,
+      "bytes": 18646,
+      "crc32": 4141966566,
+      "sha256": "fb223ea3efb2643b876861a84371575738b93573bf678d1b61d9e35d901a7739"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_563.png",
+      "file": "files/7291cb43ec73dae05c5822127e34a73d55030b5d54bb0a08f90ceba0a6f833c8.png",
+      "package": 2,
+      "bytes": 14055,
+      "crc32": 2951799607,
+      "sha256": "7291cb43ec73dae05c5822127e34a73d55030b5d54bb0a08f90ceba0a6f833c8"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_564.png",
+      "file": "files/7a6f57b1a9caeb007186137746341aab687f69b2a17f780bced830447f62a6d4.png",
+      "package": 2,
+      "bytes": 10283,
+      "crc32": 323154968,
+      "sha256": "7a6f57b1a9caeb007186137746341aab687f69b2a17f780bced830447f62a6d4"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_565.png",
+      "file": "files/2dbb50a892a79df2539ff582cb3591f228f425b35aa81b02073bdef0f55a54dc.png",
+      "package": 2,
+      "bytes": 13071,
+      "crc32": 3329150986,
+      "sha256": "2dbb50a892a79df2539ff582cb3591f228f425b35aa81b02073bdef0f55a54dc"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_566.png",
+      "file": "files/a357e2ca6e235aaf62cbbff3d19d8b4f47db7471a7d723284bcee78d6582b5c7.png",
+      "package": 2,
+      "bytes": 14673,
+      "crc32": 3428523459,
+      "sha256": "a357e2ca6e235aaf62cbbff3d19d8b4f47db7471a7d723284bcee78d6582b5c7"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_567.png",
+      "file": "files/90267313be5271bf06d800e9d60352ad93dede1f080f4a62d3684850e6a53898.png",
+      "package": 2,
+      "bytes": 13695,
+      "crc32": 2607200704,
+      "sha256": "90267313be5271bf06d800e9d60352ad93dede1f080f4a62d3684850e6a53898"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_568.png",
+      "file": "files/3f15e4179ba895da7614b1b8e6372801545218675c081c5ca79f5f5155e834d2.png",
+      "package": 2,
+      "bytes": 10138,
+      "crc32": 2887998327,
+      "sha256": "3f15e4179ba895da7614b1b8e6372801545218675c081c5ca79f5f5155e834d2"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_569.png",
+      "file": "files/09f72db631e985848dd82701656dae528781eb7246cb17e9aea877ed3f4dc5a4.png",
+      "package": 2,
+      "bytes": 12584,
+      "crc32": 771319063,
+      "sha256": "09f72db631e985848dd82701656dae528781eb7246cb17e9aea877ed3f4dc5a4"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_570.png",
+      "file": "files/bfdda770f1dfe088d61557315d68b6f9372d8101f809fe48eae5edf3165fbad9.png",
+      "package": 2,
+      "bytes": 13840,
+      "crc32": 2481408253,
+      "sha256": "bfdda770f1dfe088d61557315d68b6f9372d8101f809fe48eae5edf3165fbad9"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_571.png",
+      "file": "files/b7d72f504c1c5f091291e055eef69317e744f175abd2561d257fa20a438df20f.png",
+      "package": 2,
+      "bytes": 14179,
+      "crc32": 4202462912,
+      "sha256": "b7d72f504c1c5f091291e055eef69317e744f175abd2561d257fa20a438df20f"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_572.png",
+      "file": "files/94a5074c16f726621f341cbe340fafa9800d8e914ff9ca4ce41e1d5fc056dcb9.png",
+      "package": 2,
+      "bytes": 10416,
+      "crc32": 3702817309,
+      "sha256": "94a5074c16f726621f341cbe340fafa9800d8e914ff9ca4ce41e1d5fc056dcb9"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_573.png",
+      "file": "files/37d9974e604d6ce9048e18c136621adfe8302ef4f1a891c4f3b0ed2d6ed2132f.png",
+      "package": 2,
+      "bytes": 13163,
+      "crc32": 2075134845,
+      "sha256": "37d9974e604d6ce9048e18c136621adfe8302ef4f1a891c4f3b0ed2d6ed2132f"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_574.png",
+      "file": "files/3b4cef5e920315421e72afa0c968c285c5e3e984006c8f66f5b8e49bcd9a3e3f.png",
+      "package": 2,
+      "bytes": 14402,
+      "crc32": 3728438237,
+      "sha256": "3b4cef5e920315421e72afa0c968c285c5e3e984006c8f66f5b8e49bcd9a3e3f"
     },
     {
       "path": "Equipment/UniqueGems/Item_Gem_Unique_70.png",
@@ -21033,6 +22041,126 @@
       "bytes": 3493,
       "crc32": 420371385,
       "sha256": "e2321091c0e1bc07a33888317c3e05a76a829b2480ef56437c1346d288e838b4"
+    },
+    {
+      "path": "Units/UnitAssets/Eventtool_Unit_JadeIdol1.png",
+      "file": "files/82a0dfcbbc7b8c19d0c68a5dfc87d45f1ea6342d68b7a706308dcdd1bb100e55.png",
+      "package": 2,
+      "bytes": 25840,
+      "crc32": 2089044024,
+      "sha256": "82a0dfcbbc7b8c19d0c68a5dfc87d45f1ea6342d68b7a706308dcdd1bb100e55"
+    },
+    {
+      "path": "Units/UnitAssets/Eventtool_Unit_JadeIdol2.png",
+      "file": "files/7a933050cf938057fde23eb921584dd885c41defeaf3b36ec8b469f7ecfa9aa7.png",
+      "package": 2,
+      "bytes": 25175,
+      "crc32": 3247698006,
+      "sha256": "7a933050cf938057fde23eb921584dd885c41defeaf3b36ec8b469f7ecfa9aa7"
+    },
+    {
+      "path": "Units/UnitAssets/Eventtool_Unit_JadeIdol3.png",
+      "file": "files/e268ade82eb027730aa407ce492b367ae382bd659a7d9313decd904dc82226fd.png",
+      "package": 2,
+      "bytes": 26593,
+      "crc32": 3160071720,
+      "sha256": "e268ade82eb027730aa407ce492b367ae382bd659a7d9313decd904dc82226fd"
+    },
+    {
+      "path": "Units/UnitAssets/Eventtool_Unit_JadeLadder1.png",
+      "file": "files/242f6c80d04e55d99a9ad3d1d11d09020e88f575658246e7badb099becfc4010.png",
+      "package": 2,
+      "bytes": 19907,
+      "crc32": 1997689303,
+      "sha256": "242f6c80d04e55d99a9ad3d1d11d09020e88f575658246e7badb099becfc4010"
+    },
+    {
+      "path": "Units/UnitAssets/Eventtool_Unit_JadeLadder2.png",
+      "file": "files/5a55fdf23d482b35ff2fd58aca4fe9e167fa155a710b5dbfb689779253239c89.png",
+      "package": 2,
+      "bytes": 19780,
+      "crc32": 416268627,
+      "sha256": "5a55fdf23d482b35ff2fd58aca4fe9e167fa155a710b5dbfb689779253239c89"
+    },
+    {
+      "path": "Units/UnitAssets/Eventtool_Unit_JadeLadder3.png",
+      "file": "files/c2244bbcb96ccc94d190d7e9a34ae411eb4d498a67d925f0cfde07a003f3ddff.png",
+      "package": 2,
+      "bytes": 20028,
+      "crc32": 3186330752,
+      "sha256": "c2244bbcb96ccc94d190d7e9a34ae411eb4d498a67d925f0cfde07a003f3ddff"
+    },
+    {
+      "path": "Units/UnitAssets/Eventtool_Unit_JadeRam1.png",
+      "file": "files/501358fc1c03202c516d4c60f6f28c526b74a227813fd98c6a38911adc1cec57.png",
+      "package": 2,
+      "bytes": 22617,
+      "crc32": 2069302417,
+      "sha256": "501358fc1c03202c516d4c60f6f28c526b74a227813fd98c6a38911adc1cec57"
+    },
+    {
+      "path": "Units/UnitAssets/Eventtool_Unit_JadeRam2.png",
+      "file": "files/93afb3b7d6bb082cf92ac4ab5cd4ce1a4b9bf04170562f6d4760a3c7c9b48c8f.png",
+      "package": 2,
+      "bytes": 21915,
+      "crc32": 4238622835,
+      "sha256": "93afb3b7d6bb082cf92ac4ab5cd4ce1a4b9bf04170562f6d4760a3c7c9b48c8f"
+    },
+    {
+      "path": "Units/UnitAssets/Eventtool_Unit_JadeRam3.png",
+      "file": "files/7e5ac1854daad9279db5168171e1c95ade2d4878e4ff866df3d34455cc9740b5.png",
+      "package": 2,
+      "bytes": 23234,
+      "crc32": 4079403979,
+      "sha256": "7e5ac1854daad9279db5168171e1c95ade2d4878e4ff866df3d34455cc9740b5"
+    },
+    {
+      "path": "Units/UnitAssets/Eventtool_Unit_JadeShield1.png",
+      "file": "files/a73e443256efead6c9dfa3cc40eb3ea74f7cab02c22430fbe604680a0e14fe1c.png",
+      "package": 2,
+      "bytes": 24217,
+      "crc32": 2036790065,
+      "sha256": "a73e443256efead6c9dfa3cc40eb3ea74f7cab02c22430fbe604680a0e14fe1c"
+    },
+    {
+      "path": "Units/UnitAssets/Eventtool_Unit_JadeShield2.png",
+      "file": "files/3801a3a7a908d9ac55ef292697ff9dacb9fee7dda038d3db5496dc59901f9c0e.png",
+      "package": 2,
+      "bytes": 23734,
+      "crc32": 1036534228,
+      "sha256": "3801a3a7a908d9ac55ef292697ff9dacb9fee7dda038d3db5496dc59901f9c0e"
+    },
+    {
+      "path": "Units/UnitAssets/Eventtool_Unit_JadeShield3.png",
+      "file": "files/fb6127c7dd1cbb450329305c82aec53a45cb45c6b856427c2ab7b03a8cb146c7.png",
+      "package": 2,
+      "bytes": 24565,
+      "crc32": 1925621028,
+      "sha256": "fb6127c7dd1cbb450329305c82aec53a45cb45c6b856427c2ab7b03a8cb146c7"
+    },
+    {
+      "path": "Units/UnitAssets/Eventtool_Unit_JadeWarBanner1.png",
+      "file": "files/09f51170387599b779c1950cbc3b285ef0d6d42b8c2a47e7743b9e682822577f.png",
+      "package": 2,
+      "bytes": 20132,
+      "crc32": 3288885626,
+      "sha256": "09f51170387599b779c1950cbc3b285ef0d6d42b8c2a47e7743b9e682822577f"
+    },
+    {
+      "path": "Units/UnitAssets/Eventtool_Unit_JadeWarBanner2.png",
+      "file": "files/159344b72f8e84eb1de90b55f5124068c302ddecee7e4a7f4b49db05a8a313d6.png",
+      "package": 2,
+      "bytes": 19644,
+      "crc32": 3871583550,
+      "sha256": "159344b72f8e84eb1de90b55f5124068c302ddecee7e4a7f4b49db05a8a313d6"
+    },
+    {
+      "path": "Units/UnitAssets/Eventtool_Unit_JadeWarBanner3.png",
+      "file": "files/63abec22a3b0805db900dd864b10c3b582ab66227b7bb6b510233f13784e201a.png",
+      "package": 2,
+      "bytes": 20743,
+      "crc32": 1599148199,
+      "sha256": "63abec22a3b0805db900dd864b10c3b582ab66227b7bb6b510233f13784e201a"
     },
     {
       "path": "Units/UnitAssets/Eventtool_Unit_LadderOfTheShogun.png",

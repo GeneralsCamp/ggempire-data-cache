@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "loaderVersion": "4145051",
-  "itemVersion": "789.RC.01",
-  "appStoreVersion": "4.144.21",
-  "appStoreLoaderVersion": "4144021",
-  "versionsUrl": "https://media-s3.goodgamestudios.com/loader/4145051/versions.json",
-  "discoveredAt": "2026-11-05T20:32:23.226172Z",
-  "releaseDate": "2026-11-03T13:00:14",
-  "itemsUrl": "https://media-s3.goodgamestudios.com/loader/4145051/itemsXML/items_789_RC_01.ggs"
+  "loaderVersion": "4146033",
+  "itemVersion": "790.RC.03",
+  "appStoreVersion": "4.145.51",
+  "appStoreLoaderVersion": "4145051",
+  "versionsUrl": "https://media-s3.goodgamestudios.com/loader/4146033/versions.json",
+  "discoveredAt": "2026-11-30T11:11:38.225489Z",
+  "releaseDate": "2026-11-26T12:23:34",
+  "itemsUrl": "https://media-s3.goodgamestudios.com/loader/4146033/itemsXML/items_790_RC_03.ggs"
 }
