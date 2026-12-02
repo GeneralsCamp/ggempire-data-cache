@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T19:20:59.425Z",
+  "updatedAt": "2026-12-02T16:09:07.468Z",
   "generatedBy": "GitHub Actions",
   "languages": [
     "en",
@@ -36,7 +36,7 @@
     "archivedItemsSha256": "4af5ccfc426181e280d28c2b10781768ee9827d0cfa8f43b2786b047ffcba12f"
   },
   "language": {
-    "version": "4438",
+    "version": "4439",
     "metadataUrl": "/data/lang/metadata.json",
     "available": {
       "en": "/data/lang/en.json",
