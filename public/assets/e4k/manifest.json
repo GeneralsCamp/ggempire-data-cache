@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "loaderVersion": "4146033",
-  "itemVersion": "790.RC.03",
+  "loaderVersion": "4147041",
+  "itemVersion": "791.RC.02",
   "resolution": "x768",
   "folders": [
     "Buildings",
@@ -11,12 +11,12 @@
     "WorldmapObjects"
   ],
   "packages": [
-    "https://media-s3.goodgamestudios.com/loader/4146033/itemAssets/package_0_x768.ggs",
-    "https://media-s3.goodgamestudios.com/loader/4146033/itemAssets/package_1_x768.ggs",
-    "https://media-s3.goodgamestudios.com/loader/4146033/itemAssets/package_2_x768.ggs"
+    "https://media-s3.goodgamestudios.com/loader/4147041/itemAssets/package_0_x768.ggs",
+    "https://media-s3.goodgamestudios.com/loader/4147041/itemAssets/package_1_x768.ggs",
+    "https://media-s3.goodgamestudios.com/loader/4147041/itemAssets/package_2_x768.ggs"
   ],
-  "count": 3786,
-  "bytes": 56266220,
+  "count": 3842,
+  "bytes": 57841322,
   "assets": [
     {
       "path": "BuildingSkins/AnniversaryBWorkshop/AnniversaryBWorkshop.png",
@@ -1915,12 +1915,60 @@
       "sha256": "b5286e8238e740b09e2d1d1d34a9708168b6718608684147b87f76cac0c61028"
     },
     {
+      "path": "BuildingSkins/xmasBrewery/xmasBrewery.png",
+      "file": "files/fe6dc8e8a972999e3ec709f790ebef2a9b26706ff8b21cbf47afc7f628a83466.png",
+      "package": 0,
+      "bytes": 23459,
+      "crc32": 2923352904,
+      "sha256": "fe6dc8e8a972999e3ec709f790ebef2a9b26706ff8b21cbf47afc7f628a83466"
+    },
+    {
       "path": "BuildingSkins/xmasDefensiveWorkshop/xmasDefensiveWorkshop.png",
       "file": "files/693b85890c891605ec2bdb84e274687b3bd42c640ab5bb3855ef80bfaa6125dc.png",
       "package": 0,
       "bytes": 32602,
       "crc32": 1949958462,
       "sha256": "693b85890c891605ec2bdb84e274687b3bd42c640ab5bb3855ef80bfaa6125dc"
+    },
+    {
+      "path": "BuildingSkins/xmasGuardhouse/xmasGuardhouse.png",
+      "file": "files/602668e7d90efcffe613b98312784d7e6bf8beee2417ee56666ecec035c8e9e6.png",
+      "package": 0,
+      "bytes": 26974,
+      "crc32": 3749861959,
+      "sha256": "602668e7d90efcffe613b98312784d7e6bf8beee2417ee56666ecec035c8e9e6"
+    },
+    {
+      "path": "BuildingSkins/xmasKeep/xmasKeep.png",
+      "file": "files/374fcc221185d74c6d7ee5e36ead609c86f2e9e0cecdf365dcc0ab730e6e9d0f.png",
+      "package": 0,
+      "bytes": 50884,
+      "crc32": 1887061879,
+      "sha256": "374fcc221185d74c6d7ee5e36ead609c86f2e9e0cecdf365dcc0ab730e6e9d0f"
+    },
+    {
+      "path": "BuildingSkins/xmasMill/xmasMill.png",
+      "file": "files/c5760d282c18def9586fa1875e842a046731d37946129d11ec90265cb82d4f80.png",
+      "package": 0,
+      "bytes": 32939,
+      "crc32": 3897569409,
+      "sha256": "c5760d282c18def9586fa1875e842a046731d37946129d11ec90265cb82d4f80"
+    },
+    {
+      "path": "BuildingSkins/xmasQuarry/xmasQuarry.png",
+      "file": "files/82ea6f5de5288a6738199a90d40e731e6c3b8d9e22939633335b5f835a659810.png",
+      "package": 0,
+      "bytes": 19557,
+      "crc32": 1288718690,
+      "sha256": "82ea6f5de5288a6738199a90d40e731e6c3b8d9e22939633335b5f835a659810"
+    },
+    {
+      "path": "BuildingSkins/xmasStonemason/xmasStonemason.png",
+      "file": "files/60359827329cf1beac8da6fa607928f14e9cda97fd5d129cde8002ec65836fcd.png",
+      "package": 0,
+      "bytes": 26363,
+      "crc32": 3181090354,
+      "sha256": "60359827329cf1beac8da6fa607928f14e9cda97fd5d129cde8002ec65836fcd"
     },
     {
       "path": "BuildingSkins/xmasStronghold/xmasStronghold.png",
@@ -3763,6 +3811,14 @@
       "sha256": "9510d4c6b2076b0b067c05e99ec02a58196f59c3a3a6ccdaa867b8840cbeb5f3"
     },
     {
+      "path": "Buildings/Deco/Deco_Building_ExaltedGreenFestiveYeti/Deco_Building_ExaltedGreenFestiveYeti.png",
+      "file": "files/82920551b86a1ebb54cf141f3c7924b95f3178464f5ca4759627bdb2fb3d86f5.png",
+      "package": 0,
+      "bytes": 63154,
+      "crc32": 3043107432,
+      "sha256": "82920551b86a1ebb54cf141f3c7924b95f3178464f5ca4759627bdb2fb3d86f5"
+    },
+    {
       "path": "Buildings/Deco/Deco_Building_ExaltedGreenFireworksSpire/Deco_Building_ExaltedGreenFireworksSpire.png",
       "file": "files/832727eece1c8b56091a74fbbc30c4febc7e51b123ca14d7d1beb3790b232b96.png",
       "package": 0,
@@ -3801,6 +3857,14 @@
       "bytes": 123755,
       "crc32": 4058851625,
       "sha256": "c3855379f4c6b9a6055126870bdf1889102410621523b44498c12d4efadf01c4"
+    },
+    {
+      "path": "Buildings/Deco/Deco_Building_ExaltedGreenGuardianYeti/Deco_Building_ExaltedGreenGuardianYeti.png",
+      "file": "files/60de50ad6c35d20f7ac3be7e66b8d4fa17c987bc76b055b394423b5339594f69.png",
+      "package": 0,
+      "bytes": 67169,
+      "crc32": 3291149365,
+      "sha256": "60de50ad6c35d20f7ac3be7e66b8d4fa17c987bc76b055b394423b5339594f69"
     },
     {
       "path": "Buildings/Deco/Deco_Building_ExaltedGreenGuardianofNature/Deco_Building_ExaltedGreenGuardianofNature.png",
@@ -4107,6 +4171,30 @@
       "sha256": "01210e9151ae22f2d99c379ec2b465a2fa5f9a4dd6f75179331238f02aa402ea"
     },
     {
+      "path": "Buildings/Deco/Deco_Building_ExaltedGreenStoneBull/Deco_Building_ExaltedGreenStoneBull.png",
+      "file": "files/927235a14a18d2034786c2ed41bd5514346e71e46ec4b37eadb9a48a4aa52502.png",
+      "package": 0,
+      "bytes": 47523,
+      "crc32": 2588277870,
+      "sha256": "927235a14a18d2034786c2ed41bd5514346e71e46ec4b37eadb9a48a4aa52502"
+    },
+    {
+      "path": "Buildings/Deco/Deco_Building_ExaltedGreenStoneOwls/Deco_Building_ExaltedGreenStoneOwls.png",
+      "file": "files/81e69531773e5851be81de15ff388ffa783a905a1879b3a1d09e1a8250f45208.png",
+      "package": 0,
+      "bytes": 63903,
+      "crc32": 990602821,
+      "sha256": "81e69531773e5851be81de15ff388ffa783a905a1879b3a1d09e1a8250f45208"
+    },
+    {
+      "path": "Buildings/Deco/Deco_Building_ExaltedGreenStoneWolf/Deco_Building_ExaltedGreenStoneWolf.png",
+      "file": "files/229335ddfff8bf805e4dae1c2a51b24cbfac5a458bcf2dc9ec28a16aea08510a.png",
+      "package": 0,
+      "bytes": 60074,
+      "crc32": 891174734,
+      "sha256": "229335ddfff8bf805e4dae1c2a51b24cbfac5a458bcf2dc9ec28a16aea08510a"
+    },
+    {
       "path": "Buildings/Deco/Deco_Building_ExaltedGreenSweetSurpriseCake/Deco_Building_ExaltedGreenSweetSurpriseCake.png",
       "file": "files/6421cc5f9e06e610fb52f18492c1c3abaca75ee237bd1d2ab6f31689c39611f6.png",
       "package": 0,
@@ -4363,6 +4451,14 @@
       "sha256": "ac05e13b44286c0d248fcb7ad03186e4776c1c72e9bcb0aeb419dd20e4514861"
     },
     {
+      "path": "Buildings/Deco/Deco_Building_ExaltedPurpleFestiveYeti/Deco_Building_ExaltedPurpleFestiveYeti.png",
+      "file": "files/2a0b7c3389dadd092ecc4c2f29adcd8f57841fdd0ff7ee11942115702eaa9335.png",
+      "package": 0,
+      "bytes": 65379,
+      "crc32": 3790480752,
+      "sha256": "2a0b7c3389dadd092ecc4c2f29adcd8f57841fdd0ff7ee11942115702eaa9335"
+    },
+    {
       "path": "Buildings/Deco/Deco_Building_ExaltedPurpleFireworksSpire/Deco_Building_ExaltedPurpleFireworksSpire.png",
       "file": "files/9c384e7e851aa456ac796445659e60acd27c4aee671facde1ed700d1d465e541.png",
       "package": 0,
@@ -4401,6 +4497,14 @@
       "bytes": 123547,
       "crc32": 1619903324,
       "sha256": "673b4eaea305ed9ac47b7a72564edde0865ca5c2c52c2a267ca06f43bf9f7d93"
+    },
+    {
+      "path": "Buildings/Deco/Deco_Building_ExaltedPurpleGuardianYeti/Deco_Building_ExaltedPurpleGuardianYeti.png",
+      "file": "files/75ff8e70d503567154aaf20d64725351844f178f1ab5afef077ba70990db06b3.png",
+      "package": 0,
+      "bytes": 66416,
+      "crc32": 2248543710,
+      "sha256": "75ff8e70d503567154aaf20d64725351844f178f1ab5afef077ba70990db06b3"
     },
     {
       "path": "Buildings/Deco/Deco_Building_ExaltedPurpleGuardianofNature/Deco_Building_ExaltedPurpleGuardianofNature.png",
@@ -4651,6 +4755,22 @@
       "sha256": "b4052e0fc777fba5d8300bd9bb93d70ee3c439a4dc0e1da18c46ff67f16909f9"
     },
     {
+      "path": "Buildings/Deco/Deco_Building_ExaltedPurpleStoneBull/Deco_Building_ExaltedPurpleStoneBull.png",
+      "file": "files/8fd0de7101ffad3a4b49a91cbd266bfa60e158fc99d392bf31fff06db88e0510.png",
+      "package": 0,
+      "bytes": 47558,
+      "crc32": 3606111275,
+      "sha256": "8fd0de7101ffad3a4b49a91cbd266bfa60e158fc99d392bf31fff06db88e0510"
+    },
+    {
+      "path": "Buildings/Deco/Deco_Building_ExaltedPurpleStoneWolf/Deco_Building_ExaltedPurpleStoneWolf.png",
+      "file": "files/d1bf1dbc3e8532a588b7908c56e3864b5aacc6a27ea345c640a1a5c49b57d48c.png",
+      "package": 0,
+      "bytes": 62715,
+      "crc32": 2375643325,
+      "sha256": "d1bf1dbc3e8532a588b7908c56e3864b5aacc6a27ea345c640a1a5c49b57d48c"
+    },
+    {
       "path": "Buildings/Deco/Deco_Building_ExaltedPurpleSweetSurpriseCake/Deco_Building_ExaltedPurpleSweetSurpriseCake.png",
       "file": "files/a3a6f3c8250e884fc2d0b43c3d997e4f31a08cd05075a293356393342cd7c686.png",
       "package": 0,
@@ -4859,6 +4979,14 @@
       "sha256": "0df1fd5fdd24e19b3c0ecc224f06c65ad41f2954f86adbc6509f88fda46d54d4"
     },
     {
+      "path": "Buildings/Deco/Deco_Building_ExaltedRedFestiveYeti/Deco_Building_ExaltedRedFestiveYeti.png",
+      "file": "files/d3b0e50ad6e96d323dceaffdcc6d1962db950d0dd8c76225797800dfd5b3a6d0.png",
+      "package": 0,
+      "bytes": 65204,
+      "crc32": 2429452377,
+      "sha256": "d3b0e50ad6e96d323dceaffdcc6d1962db950d0dd8c76225797800dfd5b3a6d0"
+    },
+    {
       "path": "Buildings/Deco/Deco_Building_ExaltedRedFireworksSpire/Deco_Building_ExaltedRedFireworksSpire.png",
       "file": "files/eeb097b023168257e396c2e6bacb559795a37f9602f4f3c28596cb90596cb640.png",
       "package": 0,
@@ -4897,6 +5025,14 @@
       "bytes": 121766,
       "crc32": 4240572469,
       "sha256": "a4457baf828dd0a2226549f430a505083ac7f3fdeb166b0666d0b8562760263b"
+    },
+    {
+      "path": "Buildings/Deco/Deco_Building_ExaltedRedGuardianYeti/Deco_Building_ExaltedRedGuardianYeti.png",
+      "file": "files/bf936069634459d7222d321fda15f6291a1536c7003fd0fc8636b773bae4a7ca.png",
+      "package": 0,
+      "bytes": 65937,
+      "crc32": 2195913546,
+      "sha256": "bf936069634459d7222d321fda15f6291a1536c7003fd0fc8636b773bae4a7ca"
     },
     {
       "path": "Buildings/Deco/Deco_Building_ExaltedRedGuardianofNature/Deco_Building_ExaltedRedGuardianofNature.png",
@@ -5153,6 +5289,22 @@
       "bytes": 70887,
       "crc32": 3312603986,
       "sha256": "ed03a06216e4dafa9cca99d31fd01e59b869b090f582bdaad37eb75406e25527"
+    },
+    {
+      "path": "Buildings/Deco/Deco_Building_ExaltedRedStoneBull/Deco_Building_ExaltedRedStoneBull.png",
+      "file": "files/bca0801a4099f5e5881c5ea359a6410847127124e4665915c210bb5b38434f4a.png",
+      "package": 0,
+      "bytes": 48302,
+      "crc32": 2526664624,
+      "sha256": "bca0801a4099f5e5881c5ea359a6410847127124e4665915c210bb5b38434f4a"
+    },
+    {
+      "path": "Buildings/Deco/Deco_Building_ExaltedRedStoneWolf/Deco_Building_ExaltedRedStoneWolf.png",
+      "file": "files/ae87b309d66e5aaed52462f3a3774b7073d574942a13d62ad98f195cb6a5ffee.png",
+      "package": 0,
+      "bytes": 61558,
+      "crc32": 1079953230,
+      "sha256": "ae87b309d66e5aaed52462f3a3774b7073d574942a13d62ad98f195cb6a5ffee"
     },
     {
       "path": "Buildings/Deco/Deco_Building_ExaltedRedSweetSurpriseCake/Deco_Building_ExaltedRedSweetSurpriseCake.png",
@@ -17243,6 +17395,126 @@
       "sha256": "9077ad0dba3618cf045d1e617c8a60a60fc5eb6aeeb87c1a0c5d7b380e7f7596"
     },
     {
+      "path": "Equipment/EquipmentShared/items_unique_1631_Shared.png",
+      "file": "files/416a612f2353ed561f136d650adf6e642805a5bc075482aa40637afc762dc2ec.png",
+      "package": 1,
+      "bytes": 20979,
+      "crc32": 4250428967,
+      "sha256": "416a612f2353ed561f136d650adf6e642805a5bc075482aa40637afc762dc2ec"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1632_Shared.png",
+      "file": "files/3ad3cd8dd9670b51bdedc6a8b28c17ab88847e2044b93403fe81f678a0b50435.png",
+      "package": 1,
+      "bytes": 19623,
+      "crc32": 2535724146,
+      "sha256": "3ad3cd8dd9670b51bdedc6a8b28c17ab88847e2044b93403fe81f678a0b50435"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1633_Shared.png",
+      "file": "files/35213655e415876346a2419b2d69e345f51974e1d1d363ab83604cfecad7a1e0.png",
+      "package": 1,
+      "bytes": 18210,
+      "crc32": 1394882730,
+      "sha256": "35213655e415876346a2419b2d69e345f51974e1d1d363ab83604cfecad7a1e0"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1634_Shared.png",
+      "file": "files/e926df176e8874d84e5cd617aaee8225c07c0fbddc03f66742ab4565be37eac4.png",
+      "package": 1,
+      "bytes": 23060,
+      "crc32": 110902820,
+      "sha256": "e926df176e8874d84e5cd617aaee8225c07c0fbddc03f66742ab4565be37eac4"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1635_Shared.png",
+      "file": "files/a735ad929163cd202da3f881c394ec7ae729965e19f91894a92255bde3a66795.png",
+      "package": 1,
+      "bytes": 14189,
+      "crc32": 2044501530,
+      "sha256": "a735ad929163cd202da3f881c394ec7ae729965e19f91894a92255bde3a66795"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1636_Shared.png",
+      "file": "files/b74422288af405f235eeb523f19e5c59d99c2993131ec1efff60d405599c15a2.png",
+      "package": 1,
+      "bytes": 20857,
+      "crc32": 4082291079,
+      "sha256": "b74422288af405f235eeb523f19e5c59d99c2993131ec1efff60d405599c15a2"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1638_Shared.png",
+      "file": "files/f2a17fd108ef6d43f11f4bb8e0d6b561772743ed5852e982e3c7ecedc2c6585c.png",
+      "package": 1,
+      "bytes": 18113,
+      "crc32": 3333881725,
+      "sha256": "f2a17fd108ef6d43f11f4bb8e0d6b561772743ed5852e982e3c7ecedc2c6585c"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1639_Shared.png",
+      "file": "files/3d4ac66be2c3be6021514480ed41d7656d966070bb864b6414373a4cb5075ecd.png",
+      "package": 1,
+      "bytes": 23081,
+      "crc32": 2688595047,
+      "sha256": "3d4ac66be2c3be6021514480ed41d7656d966070bb864b6414373a4cb5075ecd"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1640_Shared.png",
+      "file": "files/d147647502fa6f915287a947a9130eff767556bf0159377712b9be97ad04376c.png",
+      "package": 1,
+      "bytes": 14216,
+      "crc32": 2730698836,
+      "sha256": "d147647502fa6f915287a947a9130eff767556bf0159377712b9be97ad04376c"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1641_Shared.png",
+      "file": "files/07bbe1871816340924c6dde90e8d836482460afd2bb02c1ca0b527db2453492c.png",
+      "package": 1,
+      "bytes": 20856,
+      "crc32": 2021544874,
+      "sha256": "07bbe1871816340924c6dde90e8d836482460afd2bb02c1ca0b527db2453492c"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1643_Shared.png",
+      "file": "files/7b5b26d0023655ca944f5c24381a7cfb216b7e05856cdd061fdd5dca82c81446.png",
+      "package": 1,
+      "bytes": 18347,
+      "crc32": 2885648729,
+      "sha256": "7b5b26d0023655ca944f5c24381a7cfb216b7e05856cdd061fdd5dca82c81446"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1644_Shared.png",
+      "file": "files/cacea84673400a498fdd8582bfb0b3b518a9becf3b77441875de160f09e5d964.png",
+      "package": 1,
+      "bytes": 23285,
+      "crc32": 1199509687,
+      "sha256": "cacea84673400a498fdd8582bfb0b3b518a9becf3b77441875de160f09e5d964"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1645_Shared.png",
+      "file": "files/4ef9b0b81b5718303e413afdb49772376d4246bd73816b557e04ff91158d4332.png",
+      "package": 1,
+      "bytes": 14162,
+      "crc32": 2517079006,
+      "sha256": "4ef9b0b81b5718303e413afdb49772376d4246bd73816b557e04ff91158d4332"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1646_Shared.png",
+      "file": "files/e6c9e616a56b26fbdfd19ff27bf32e463aa9bc55ce5fccbce0e6f8718de2995f.png",
+      "package": 1,
+      "bytes": 21241,
+      "crc32": 989764330,
+      "sha256": "e6c9e616a56b26fbdfd19ff27bf32e463aa9bc55ce5fccbce0e6f8718de2995f"
+    },
+    {
+      "path": "Equipment/EquipmentShared/items_unique_1650_Shared.png",
+      "file": "files/4873fc61f03e9d0c8ac7ecc7ad203efab4739f18de97e5f42fcbe6248a4b0eb5.png",
+      "package": 1,
+      "bytes": 17952,
+      "crc32": 524414264,
+      "sha256": "4873fc61f03e9d0c8ac7ecc7ad203efab4739f18de97e5f42fcbe6248a4b0eb5"
+    },
+    {
       "path": "Equipment/EquipmentShared/items_unique_1654_Shared.png",
       "file": "files/6f114c4895bdd0fe525d2988d5a9ec804c09974dc3ea8edbf2707ee1cbed5a20.png",
       "package": 2,
@@ -19665,6 +19937,102 @@
       "bytes": 14402,
       "crc32": 3728438237,
       "sha256": "3b4cef5e920315421e72afa0c968c285c5e3e984006c8f66f5b8e49bcd9a3e3f"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_575.png",
+      "file": "files/0928e81b547f9066dcbd25439ddb8a18239b485d27c07409d226955111244771.png",
+      "package": 1,
+      "bytes": 11960,
+      "crc32": 3542493546,
+      "sha256": "0928e81b547f9066dcbd25439ddb8a18239b485d27c07409d226955111244771"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_576.png",
+      "file": "files/eafc14cd95200baa689e5ea1bfcd1381c854d46836661a7c2c8f2ce09f897677.png",
+      "package": 1,
+      "bytes": 14640,
+      "crc32": 4027422510,
+      "sha256": "eafc14cd95200baa689e5ea1bfcd1381c854d46836661a7c2c8f2ce09f897677"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_577.png",
+      "file": "files/4b9fc22d8d95fe1a80ec4adc692a4ea82b6fe90611243c9c67e44d2d35c4f904.png",
+      "package": 1,
+      "bytes": 11880,
+      "crc32": 2892788239,
+      "sha256": "4b9fc22d8d95fe1a80ec4adc692a4ea82b6fe90611243c9c67e44d2d35c4f904"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_578.png",
+      "file": "files/0ba1e9ec271b7d92c17c1cb19934a873d32896cac1f4b1ce4a7c5fa01f413fd1.png",
+      "package": 1,
+      "bytes": 12564,
+      "crc32": 3193446511,
+      "sha256": "0ba1e9ec271b7d92c17c1cb19934a873d32896cac1f4b1ce4a7c5fa01f413fd1"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_579.png",
+      "file": "files/bba07c922d33665ea54501a00a348875d1dbbefea96b4a3cfee66fb12faaf0aa.png",
+      "package": 1,
+      "bytes": 11684,
+      "crc32": 4238577525,
+      "sha256": "bba07c922d33665ea54501a00a348875d1dbbefea96b4a3cfee66fb12faaf0aa"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_580.png",
+      "file": "files/463503fa79376dc51f1a32987184b466be4aa209384abe8e15ed4c2de35c2ecf.png",
+      "package": 1,
+      "bytes": 14025,
+      "crc32": 535396457,
+      "sha256": "463503fa79376dc51f1a32987184b466be4aa209384abe8e15ed4c2de35c2ecf"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_581.png",
+      "file": "files/258f041e1485a8bf3a68f7b67bf9c1e6817412b297feea13a2597fd3d37b1699.png",
+      "package": 1,
+      "bytes": 11509,
+      "crc32": 3347212569,
+      "sha256": "258f041e1485a8bf3a68f7b67bf9c1e6817412b297feea13a2597fd3d37b1699"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_582.png",
+      "file": "files/19deca557b9a830114d927bc6b0402f724b41f736f3174891158b7554f2d5f22.png",
+      "package": 1,
+      "bytes": 12039,
+      "crc32": 1711655370,
+      "sha256": "19deca557b9a830114d927bc6b0402f724b41f736f3174891158b7554f2d5f22"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_583.png",
+      "file": "files/35aad36d98b5d5cc245c04f2c2192b0137d36b76389baabc3665b01e90c6d55c.png",
+      "package": 1,
+      "bytes": 11976,
+      "crc32": 636901423,
+      "sha256": "35aad36d98b5d5cc245c04f2c2192b0137d36b76389baabc3665b01e90c6d55c"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_584.png",
+      "file": "files/35abf87bf3c2318deb844c9d99d5bada857e27bd9d4a48daa89d025b858c5345.png",
+      "package": 1,
+      "bytes": 14740,
+      "crc32": 1111209219,
+      "sha256": "35abf87bf3c2318deb844c9d99d5bada857e27bd9d4a48daa89d025b858c5345"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_585.png",
+      "file": "files/4a7d9ba2406e911883d8b21292fd739f94ea90b433575d9ec1264db4c8a83edc.png",
+      "package": 1,
+      "bytes": 11890,
+      "crc32": 654096555,
+      "sha256": "4a7d9ba2406e911883d8b21292fd739f94ea90b433575d9ec1264db4c8a83edc"
+    },
+    {
+      "path": "Equipment/UniqueGems/Item_Gem_Unique_586.png",
+      "file": "files/201bf747d76ccfc75caf85a1a8e6c31677660a52fb2eecbc21d17bf36150e246.png",
+      "package": 1,
+      "bytes": 12456,
+      "crc32": 3150596698,
+      "sha256": "201bf747d76ccfc75caf85a1a8e6c31677660a52fb2eecbc21d17bf36150e246"
     },
     {
       "path": "Equipment/UniqueGems/Item_Gem_Unique_70.png",
@@ -24931,6 +25299,14 @@
       "sha256": "f155cbc271a538037b7d61eb1c1664f9d1c82cdbfa12fd96d8dc463f98844b99"
     },
     {
+      "path": "WorldmapObjects/Castles/Castle/Castle_Mapobject_Special_SunforgeBeacon.png",
+      "file": "files/87069ba9f131331dc6db00d601e247368335b6b61988ceae70c1adca4e9860d0.png",
+      "package": 0,
+      "bytes": 9691,
+      "crc32": 4000715415,
+      "sha256": "87069ba9f131331dc6db00d601e247368335b6b61988ceae70c1adca4e9860d0"
+    },
+    {
       "path": "WorldmapObjects/Castles/Castle/Castle_Mapobject_Special_TreasureChest.png",
       "file": "files/ffe613a0ce9f557d0fe09a8bd91467bb0c72085d5ee710c679a0aaec85ac5b12.png",
       "package": 0,
@@ -25001,6 +25377,14 @@
       "bytes": 2281,
       "crc32": 3009929787,
       "sha256": "f5715bfac5eeeae407b3a9779031729759bb3de2586ff8974c2c73f34d7d8381"
+    },
+    {
+      "path": "WorldmapObjects/Castles/Castle/Castle_Mapobject_Special_WintertidePyramid.png",
+      "file": "files/e6d40221417f5576af6a2e584724eda7bec3a4f04de60b86f3c0dcacaf88f638.png",
+      "package": 0,
+      "bytes": 10817,
+      "crc32": 316036985,
+      "sha256": "e6d40221417f5576af6a2e584724eda7bec3a4f04de60b86f3c0dcacaf88f638"
     },
     {
       "path": "WorldmapObjects/Castles/Castle/Castle_Mapobject_Special_WitchCastle.png",
@@ -27139,6 +27523,14 @@
       "sha256": "b112b436c1415dbabddb752cc7f4b6faf1fe5074795aba95b4e23600d4145369"
     },
     {
+      "path": "WorldmapObjects/Landmarks/Capital_Mapobject_Basic/Castle_Mapobject_Capital_Classic_Special_SunforgeBeacon.png",
+      "file": "files/2af6bbb8d3b8413f93c5e39dc40519cfe8a44c255bddfe0926d35c49a559b793.png",
+      "package": 0,
+      "bytes": 24629,
+      "crc32": 2698781137,
+      "sha256": "2af6bbb8d3b8413f93c5e39dc40519cfe8a44c255bddfe0926d35c49a559b793"
+    },
+    {
       "path": "WorldmapObjects/Landmarks/Capital_Mapobject_Basic/Castle_Mapobject_Capital_Classic_Special_TreasureChest.png",
       "file": "files/7723e95576f413e9afd8ea89e09e995001218c6d8a5c675f989b2d8d59fb85c9.png",
       "package": 0,
@@ -27177,6 +27569,14 @@
       "bytes": 5788,
       "crc32": 3091579854,
       "sha256": "5c4fdb4369d43cf2d761beab0bb7ed801fd64a0e3ed293df0a885dd08fc4d744"
+    },
+    {
+      "path": "WorldmapObjects/Landmarks/Capital_Mapobject_Basic/Castle_Mapobject_Capital_Classic_Special_WintertidePyramid.png",
+      "file": "files/282b11c092c73e6d1fe8df73b25a3b3cdfd6f95a89ee2827948e20f92fa766f1.png",
+      "package": 0,
+      "bytes": 26557,
+      "crc32": 4081320358,
+      "sha256": "282b11c092c73e6d1fe8df73b25a3b3cdfd6f95a89ee2827948e20f92fa766f1"
     },
     {
       "path": "WorldmapObjects/Landmarks/Capital_Mapobject_Basic/Castle_Mapobject_Capital_Classic_Special_WitchCastle.png",
@@ -27979,6 +28379,14 @@
       "sha256": "9d426f9cf99015f9dc5f554df08ce66e88e42cfbbc8f0997f87b97d733abd8e4"
     },
     {
+      "path": "WorldmapObjects/Landmarks/Metropol_Mapobject_Basic/Metropol_Mapobject_Basic_Special_SunforgeBeacon.png",
+      "file": "files/008b6c8c817e380b3c03c2d8a94e7922a62c5b0116b9115abd712a595738957f.png",
+      "package": 0,
+      "bytes": 13434,
+      "crc32": 1145612911,
+      "sha256": "008b6c8c817e380b3c03c2d8a94e7922a62c5b0116b9115abd712a595738957f"
+    },
+    {
       "path": "WorldmapObjects/Landmarks/Metropol_Mapobject_Basic/Metropol_Mapobject_Basic_Special_TreasureChest.png",
       "file": "files/3d69d4785d2bb5d95463d6cbbf6ef20dc1488f3230946e6d7b6446fe75f17289.png",
       "package": 0,
@@ -28017,6 +28425,14 @@
       "bytes": 4006,
       "crc32": 2076669846,
       "sha256": "1274ded510550ccb43ef1e79cb75e2a4e1a4d414142d42c6756dd967c29ea005"
+    },
+    {
+      "path": "WorldmapObjects/Landmarks/Metropol_Mapobject_Basic/Metropol_Mapobject_Basic_Special_WintertidePyramid.png",
+      "file": "files/fbd5950e7df7ac5ee48b1734065480ef7546fb97d1177d6f7379f729ee1edd45.png",
+      "package": 0,
+      "bytes": 15420,
+      "crc32": 3980816198,
+      "sha256": "fbd5950e7df7ac5ee48b1734065480ef7546fb97d1177d6f7379f729ee1edd45"
     },
     {
       "path": "WorldmapObjects/Landmarks/Metropol_Mapobject_Basic/Metropol_Mapobject_Basic_Special_WitchCastle.png",
@@ -28795,6 +29211,14 @@
       "sha256": "a4aae99f40df40b753e0923b6a59c93046e517c4c56f2ce6524c111f6ed70cef"
     },
     {
+      "path": "WorldmapObjects/Outposts/Outpost_Mapobject_Level_Special_SunforgeBeacon/Outpost_Mapobject_Level_Special_SunforgeBeacon.png",
+      "file": "files/c8e2ea801de4af446bfc401467ebf39391757dba02a68d4c7517ba61519a4648.png",
+      "package": 0,
+      "bytes": 3635,
+      "crc32": 4188862301,
+      "sha256": "c8e2ea801de4af446bfc401467ebf39391757dba02a68d4c7517ba61519a4648"
+    },
+    {
       "path": "WorldmapObjects/Outposts/Outpost_Mapobject_Level_Special_TreasureChest/Outpost_Mapobject_Level_Special_TreasureChest.png",
       "file": "files/f32a87598f1645a09931bff5c6fe78aebce966c485bc36458b1676ccfa5c2e82.png",
       "package": 0,
@@ -28817,6 +29241,14 @@
       "bytes": 1589,
       "crc32": 1640163843,
       "sha256": "7d9d6bd14354bd88043566b3e667ef01d9abc2b5932122c508a9d1505de7fe38"
+    },
+    {
+      "path": "WorldmapObjects/Outposts/Outpost_Mapobject_Level_Special_WintertidePyramid/Outpost_Mapobject_Level_Special_WintertidePyramid.png",
+      "file": "files/650f267a3e7444974ee32fd9a3777582ab9df67e24289538e6571cc241ca39cf.png",
+      "package": 0,
+      "bytes": 3786,
+      "crc32": 1245705010,
+      "sha256": "650f267a3e7444974ee32fd9a3777582ab9df67e24289538e6571cc241ca39cf"
     },
     {
       "path": "WorldmapObjects/Outposts/Outpost_Mapobject_Level_Special_WitchCastle/Outpost_Mapobject_Level_Special_WitchCastle.png",
@@ -29995,6 +30427,14 @@
       "sha256": "aa6544429342766929b5c51434a219f98bb820c38117fc3b529e2ec5fafa5206"
     },
     {
+      "path": "WorldmapObjects/Previews/Mapobjects_Preview/Preview_Castle_Mapobject_Special_SunforgeBeacon.png",
+      "file": "files/ae537d233e604f9835e394b7d6b18687e90ac2e64af352b2bb7484233428223e.png",
+      "package": 0,
+      "bytes": 28965,
+      "crc32": 394541498,
+      "sha256": "ae537d233e604f9835e394b7d6b18687e90ac2e64af352b2bb7484233428223e"
+    },
+    {
       "path": "WorldmapObjects/Previews/Mapobjects_Preview/Preview_Castle_Mapobject_Special_TreasureChest.png",
       "file": "files/31f8465bf5fc65165cb02a911ae9480b722b4d5bdbf49ebb6863376ea83afbf0.png",
       "package": 0,
@@ -30065,6 +30505,14 @@
       "bytes": 6665,
       "crc32": 1814685219,
       "sha256": "81028fdd45595774f918e8a54aef18e58e7655b513c377da3b90ffc8acb13372"
+    },
+    {
+      "path": "WorldmapObjects/Previews/Mapobjects_Preview/Preview_Castle_Mapobject_Special_WintertidePyramid.png",
+      "file": "files/dace82bdfc17805ec741126413cac4e094e80c0ad69d9dfb82fde461c48ab308.png",
+      "package": 0,
+      "bytes": 33566,
+      "crc32": 840225966,
+      "sha256": "dace82bdfc17805ec741126413cac4e094e80c0ad69d9dfb82fde461c48ab308"
     },
     {
       "path": "WorldmapObjects/Previews/Mapobjects_Preview/Preview_Castle_Mapobject_Special_WitchCastle.png",
