@@ -1,13 +1,6 @@
 {
   "empireItems": [
     {
-      "version": "788.02",
-      "addedAt": "2026-10-20T09:28:59.973Z",
-      "sourceUrl": "https://empire-html5.goodgamestudios.com/default/items/items_v788.02.json",
-      "file": "/data/empire/items/items_788_02.json",
-      "latestFile": "/data/empire/items_latest.json"
-    },
-    {
       "version": "788.03",
       "addedAt": "2026-10-26T10:35:54.812Z",
       "sourceUrl": "https://empire-html5.goodgamestudios.com/default/items/items_v788.03.json",
@@ -54,6 +47,13 @@
       "addedAt": "2026-11-30T11:13:12.455Z",
       "sourceUrl": "https://empire-html5.goodgamestudios.com/default/items/items_v790.09.json",
       "file": "/data/empire/items/items_790_09.json",
+      "latestFile": "/data/empire/items_latest.json"
+    },
+    {
+      "version": "791.03",
+      "addedAt": "2026-12-08T13:24:02.270Z",
+      "sourceUrl": "https://empire-html5.goodgamestudios.com/default/items/items_v791.03.json",
+      "file": "/data/empire/items/items_791_03.json",
       "latestFile": "/data/empire/items_latest.json"
     }
   ],
@@ -268,6 +268,20 @@
       "versionsSourceUrl": "https://media-s3.goodgamestudios.com/loader/4147041/versions.json",
       "sourceUrl": "https://media-s3.goodgamestudios.com/loader/4147041/itemsXML/items_791_RC_02.ggs",
       "file": "/data/preclient/items/items_4147041_791_RC_02.json",
+      "latestFile": "/data/preclient/items_latest.json"
+    },
+    {
+      "source": "preclient",
+      "releaseChannel": "preclient",
+      "loaderSource": "discovery-config",
+      "appVersion": "4147041",
+      "appStoreVersion": "4.146.33",
+      "appStoreLoaderVersion": "4146033",
+      "itemVersion": "791.RC.03",
+      "addedAt": "2026-12-08T13:24:06.017Z",
+      "versionsSourceUrl": "https://media-s3.goodgamestudios.com/loader/4147041/versions.json",
+      "sourceUrl": "https://media-s3.goodgamestudios.com/loader/4147041/itemsXML/items_791_RC_03.ggs",
+      "file": "/data/preclient/items/items_4147041_791_RC_03.json",
       "latestFile": "/data/preclient/items_latest.json"
     }
   ]

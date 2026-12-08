@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T08:14:12.891Z",
+  "updatedAt": "2026-12-08T13:24:01.573Z",
   "generatedBy": "GitHub Actions",
   "languages": [
     "en",
@@ -28,12 +28,12 @@
     "tr"
   ],
   "empire": {
-    "itemVersion": "790.09",
+    "itemVersion": "791.03",
     "itemVersionUrl": "/data/empire/ItemsVersion.properties",
     "itemsUrl": "/data/empire/items_latest.json",
-    "archivedItemsUrl": "/data/empire/items/items_790_09.json",
-    "originalItemsUrl": "https://empire-html5.goodgamestudios.com/default/items/items_v790.09.json",
-    "archivedItemsSha256": "4af5ccfc426181e280d28c2b10781768ee9827d0cfa8f43b2786b047ffcba12f"
+    "archivedItemsUrl": "/data/empire/items/items_791_03.json",
+    "originalItemsUrl": "https://empire-html5.goodgamestudios.com/default/items/items_v791.03.json",
+    "archivedItemsSha256": "e02f836b36205ca46925951401f014c4801ac1657a8e819f7a8b18a3ec203da0"
   },
   "language": {
     "version": "4443",
@@ -89,22 +89,22 @@
     "appStoreVersion": "4.146.33",
     "appStoreLoaderVersion": "4146033",
     "loaderSource": "discovery-config",
-    "itemVersion": "791.RC.02",
+    "itemVersion": "791.RC.03",
     "appstoreUrl": "/data/e4k/appstore.json",
     "versionsUrl": "/data/preclient/versions.json",
     "itemsUrl": "/data/preclient/items_latest.json",
-    "archivedItemsUrl": "/data/preclient/items/items_4147041_791_RC_02.json",
+    "archivedItemsUrl": "/data/preclient/items/items_4147041_791_RC_03.json",
     "originalVersionsUrl": "https://media-s3.goodgamestudios.com/loader/4147041/versions.json",
-    "originalItemsUrl": "https://media-s3.goodgamestudios.com/loader/4147041/itemsXML/items_791_RC_02.ggs",
-    "archivedItemsSha256": "cf1789c03c457e1f024097a4ef841e1a0c9f8c957a7b901770e6f574ea1814fe"
+    "originalItemsUrl": "https://media-s3.goodgamestudios.com/loader/4147041/itemsXML/items_791_RC_03.ggs",
+    "archivedItemsSha256": "4b46ae413ea10ed11bceace97051ef2704935bc3af2e77ddc935b381a1b34d22"
   },
   "empireDll": {
     "available": true,
-    "version": "1f38cd64732e9519fb9d",
+    "version": "c3bc68b1afb25b995815",
     "source": "empire-index-preload",
     "versionUrl": "/data/empire/dll/version.json",
     "dllUrl": "/data/empire/dll/ggs.dll.latest.js",
     "originalIndexUrl": "https://empire-html5.goodgamestudios.com/default/index.html",
-    "originalDllUrl": "https://empire-html5.goodgamestudios.com/default/dll/ggs.dll.1f38cd64732e9519fb9d.js"
+    "originalDllUrl": "https://empire-html5.goodgamestudios.com/default/dll/ggs.dll.c3bc68b1afb25b995815.js"
   }
 }
