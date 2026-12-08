@@ -62,20 +62,6 @@
       "source": "e4k",
       "releaseChannel": "live",
       "loaderSource": "app-store",
-      "appVersion": "4143095",
-      "appStoreVersion": "4.143.95",
-      "appStoreLoaderVersion": "4143095",
-      "itemVersion": "787.RC.03",
-      "addedAt": "2026-10-12T12:51:28.820Z",
-      "versionsSourceUrl": "https://media-s3.goodgamestudios.com/loader/4143095/versions.json",
-      "sourceUrl": "https://media-s3.goodgamestudios.com/loader/4143095/itemsXML/items_787_RC_03.ggs",
-      "file": "/data/e4k/items/items_4143095_787_RC_03.json",
-      "latestFile": "/data/e4k/items_latest.json"
-    },
-    {
-      "source": "e4k",
-      "releaseChannel": "live",
-      "loaderSource": "app-store",
       "appVersion": "4144021",
       "appStoreVersion": "4.144.21",
       "appStoreLoaderVersion": "4144021",
@@ -168,6 +154,20 @@
       "versionsSourceUrl": "https://media-s3.goodgamestudios.com/loader/4146033/versions.json",
       "sourceUrl": "https://media-s3.goodgamestudios.com/loader/4146033/itemsXML/items_790_RC_03.ggs",
       "file": "/data/e4k/items/items_4146033_790_RC_03.json",
+      "latestFile": "/data/e4k/items_latest.json"
+    },
+    {
+      "source": "e4k",
+      "releaseChannel": "live",
+      "loaderSource": "app-store",
+      "appVersion": "4147041",
+      "appStoreVersion": "4.147.41",
+      "appStoreLoaderVersion": "4147041",
+      "itemVersion": "791.RC.03",
+      "addedAt": "2026-12-08T15:47:22.798Z",
+      "versionsSourceUrl": "https://media-s3.goodgamestudios.com/loader/4147041/versions.json",
+      "sourceUrl": "https://media-s3.goodgamestudios.com/loader/4147041/itemsXML/items_791_RC_03.ggs",
+      "file": "/data/e4k/items/items_4147041_791_RC_03.json",
       "latestFile": "/data/e4k/items_latest.json"
     }
   ],
