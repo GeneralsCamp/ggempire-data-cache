@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:47:18.967Z",
+  "updatedAt": "2026-12-08T20:30:30.498Z",
   "generatedBy": "GitHub Actions",
   "languages": [
     "en",
@@ -69,18 +69,34 @@
   "e4k": {
     "source": "e4k",
     "releaseChannel": "live",
-    "appVersion": "4147041",
-    "appStoreVersion": "4.147.41",
-    "appStoreLoaderVersion": "4147041",
+    "appVersion": "4146033",
+    "appStoreVersion": "4.146.33",
+    "appStoreLoaderVersion": "4146033",
     "loaderSource": "app-store",
-    "itemVersion": "791.RC.03",
+    "itemVersion": "790.RC.03",
     "appstoreUrl": "/data/e4k/appstore.json",
     "versionsUrl": "/data/e4k/versions.json",
     "itemsUrl": "/data/e4k/items_latest.json",
-    "archivedItemsUrl": "/data/e4k/items/items_4147041_791_RC_03.json",
+    "archivedItemsUrl": "/data/e4k/items/items_4146033_790_RC_03.json",
+    "originalVersionsUrl": "https://media-s3.goodgamestudios.com/loader/4146033/versions.json",
+    "originalItemsUrl": "https://media-s3.goodgamestudios.com/loader/4146033/itemsXML/items_790_RC_03.ggs",
+    "archivedItemsSha256": "ca5d6970f5596516e9285861b0bb3464f8bc5b457c2f7f06d891f006dcd0e7fe"
+  },
+  "preclient": {
+    "source": "preclient",
+    "releaseChannel": "preclient",
+    "appVersion": "4147041",
+    "appStoreVersion": "4.146.33",
+    "appStoreLoaderVersion": "4146033",
+    "loaderSource": "discovery-config",
+    "itemVersion": "791.RC.03",
+    "appstoreUrl": "/data/e4k/appstore.json",
+    "versionsUrl": "/data/preclient/versions.json",
+    "itemsUrl": "/data/preclient/items_latest.json",
+    "archivedItemsUrl": "/data/preclient/items/items_4147041_791_RC_03.json",
     "originalVersionsUrl": "https://media-s3.goodgamestudios.com/loader/4147041/versions.json",
     "originalItemsUrl": "https://media-s3.goodgamestudios.com/loader/4147041/itemsXML/items_791_RC_03.ggs",
-    "archivedItemsSha256": "8296d9b261f6dd67cf152f4591b75164952eb185d8e49eaa565da54aaee672d3"
+    "archivedItemsSha256": "4b46ae413ea10ed11bceace97051ef2704935bc3af2e77ddc935b381a1b34d22"
   },
   "empireDll": {
     "available": true,
