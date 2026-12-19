@@ -9,7 +9,7 @@ permissions:
 
 concurrency:
   group: data-cache-writes
-  cancel-in-progress: false
+  queue: max
 
 jobs:
   discover:
@@ -17,10 +17,12 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref }}
 
       - name: Setup Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
@@ -40,9 +42,12 @@ jobs:
           git add config/e4k-loader.json public/assets/e4k/
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
-            echo "Loader and selected assets are already current."
+            echo "No changes found." | tee -a "$GITHUB_STEP_SUMMARY"
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+          if ! git diff --cached --quiet -- config/e4k-loader.json; then
+            echo "loader_changed=true" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Commit discovered loader and assets
@@ -54,8 +59,17 @@ jobs:
           git pull --rebase origin "$GITHUB_REF_NAME"
           git push origin "HEAD:$GITHUB_REF_NAME"
 
-      - name: Start data cache update
+      - name: Summarize published changes
         if: steps.changes.outputs.changed == 'true'
+        continue-on-error: true
+        run: node scripts/summarize-cache-update.mjs >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Refresh E4K game data
+        if: steps.changes.outputs.loader_changed == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh workflow run update-data.yml --ref "$GITHUB_REF_NAME"
+        run: gh workflow run update-data.yml --ref "$GITHUB_REF_NAME" -f e4k_only=true
+
+      - name: Summarize failure
+        if: failure()
+        run: echo "E4K loader update failed. See the failed step in the run log." >> "$GITHUB_STEP_SUMMARY"

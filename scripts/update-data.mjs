@@ -1,6 +1,7 @@
-import { mkdir, readFile, writeFile, copyFile, rm, readdir } from "node:fs/promises";
+import { mkdir, readFile, writeFile, copyFile, rm, readdir, stat } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { createHash } from "node:crypto";
+import { isDeepStrictEqual } from "node:util";
 import path from "node:path";
 import JSZip from "jszip";
 import { XMLParser } from "fast-xml-parser";
@@ -150,6 +151,27 @@ async function writeTextIfChanged(filePath, content) {
     await writeFile(filePath, content, "utf8");
     console.log(`Updated: ${filePath}`);
     return true;
+}
+
+function withoutDeploymentTime(data) {
+    const { deployTime, ...metadata } = data["@metadata"] ?? {};
+    return { ...data, "@metadata": metadata };
+}
+
+function withoutAppStoreRatings(data) {
+    return {
+        ...data,
+        results: data.results?.map((result) => {
+            const {
+                averageUserRating,
+                averageUserRatingForCurrentVersion,
+                userRatingCount,
+                userRatingCountForCurrentVersion,
+                ...release
+            } = result;
+            return release;
+        })
+    };
 }
 
 async function copyIfMissingOrChanged(fromPath, toPath) {
@@ -543,7 +565,7 @@ async function updateEmpireItems({ history, manifest }) {
     };
 }
 
-async function updateLanguages({ manifest }) {
+async function updateLanguages({ manifest, previousLanguage }) {
     console.log("");
     console.log("=== Languages ===");
 
@@ -558,10 +580,11 @@ async function updateLanguages({ manifest }) {
 
     const metadataRel =
         "lang/metadata.json";
-
-    await writeTextIfChanged(
-        outputPath(metadataRel),
-        JSON.stringify(metadata, null, 2) + "\n"
+    const metadataPath = outputPath(metadataRel);
+    const previousMetadata = await readJsonIfExists(metadataPath, null);
+    const metadataChanged = !previousMetadata || !isDeepStrictEqual(
+        withoutDeploymentTime(previousMetadata),
+        withoutDeploymentTime(metadata)
     );
 
     const files = {};
@@ -587,7 +610,15 @@ async function updateLanguages({ manifest }) {
             const langText =
                 await fetchText(langUrl, 30000);
 
-            JSON.parse(langText);
+            const language = JSON.parse(langText);
+            const previous = await readJsonIfExists(latestPath, null);
+            if (previous && isDeepStrictEqual(
+                withoutDeploymentTime(previous),
+                withoutDeploymentTime(language)
+            )) {
+                console.log(`No change: ${latestPath}`);
+                return false;
+            }
 
             return await writeTextIfChanged(
                 latestPath,
@@ -612,22 +643,17 @@ async function updateLanguages({ manifest }) {
     }
 
     const englishChanged = await updateLanguage("en");
-
-    if (!englishChanged) {
-        console.log("English unchanged; skipping remaining languages.");
-
-        manifest.language = {
-            version: langVersion,
-            metadataUrl: dataPath(metadataRel),
-            available: files,
-            failed
-        };
-        return;
-    }
-
+    const refreshAll = metadataChanged || langVersion !== previousLanguage?.version || englishChanged;
+    const previouslyFailed = new Set(previousLanguage?.failed?.map(({ langCode }) => langCode));
     for (const langCode of LANGUAGES) {
         if (langCode === "en") continue;
-        await updateLanguage(langCode);
+        if (refreshAll || previouslyFailed.has(langCode) || !existsSync(outputPath(`lang/${langCode}.json`))) {
+            await updateLanguage(langCode);
+        }
+    }
+
+    if (metadataChanged) {
+        await writeTextIfChanged(metadataPath, JSON.stringify(metadata, null, 2) + "\n");
     }
 
     manifest.language = {
@@ -651,15 +677,19 @@ async function updateE4k({ history, manifest }) {
     const appstoreRel =
         "e4k/appstore.json";
 
-    await writeTextIfChanged(
-        outputPath(appstoreRel),
-        JSON.stringify(appstoreJson, null, 2) + "\n"
-    );
-
     const {
         appStoreVersion,
         loaderVersion: apiLoaderVersion
     } = parseE4kLoaderVersionFromAppStore(appstoreJson);
+
+    const appstorePath = outputPath(appstoreRel);
+    const previousAppStore = await readJsonIfExists(appstorePath, null);
+    if (!previousAppStore || !isDeepStrictEqual(
+        withoutAppStoreRatings(previousAppStore),
+        withoutAppStoreRatings(appstoreJson)
+    )) {
+        await writeTextIfChanged(appstorePath, JSON.stringify(appstoreJson, null, 2) + "\n");
+    }
 
     const loaderConfig =
         await readJsonIfExists(E4K_LOADER_CONFIG_PATH, {});
@@ -844,29 +874,33 @@ async function updateEmpireDll({ manifest }) {
     const latestPath =
         outputPath(latestRel);
 
-    console.log(`Downloading Empire DLL ${info.version}`);
-
-    const dllText =
-        await fetchText(info.dllUrl, 60000);
-
-    await writeTextIfChanged(
-        latestPath,
-        dllText
-    );
-
+    const versionPath = outputPath(versionRel);
+    const previousVersion = await readJsonIfExists(versionPath, {});
+    const { checkedAt, ...previousInfo } = previousVersion;
     const versionInfo = {
         version: info.version,
         source: info.source,
         versionUrl: info.versionUrl,
         dllUrl: info.dllUrl,
-        latestFile: dataPath(latestRel),
-        checkedAt: new Date().toISOString()
+        latestFile: dataPath(latestRel)
     };
-
-    await writeTextIfChanged(
-        outputPath(versionRel),
-        JSON.stringify(versionInfo, null, 2) + "\n"
-    );
+    const cachedDll = previousInfo.version === info.version &&
+        previousInfo.dllUrl === info.dllUrl && existsSync(latestPath) &&
+        (await stat(latestPath)).size > 0;
+    if (cachedDll) {
+        console.log(`Empire DLL ${info.version} already cached.`);
+    } else {
+        console.log(`Downloading Empire DLL ${info.version}`);
+        const dllText = await fetchText(info.dllUrl, 60000);
+        if (!dllText.trim()) throw new Error(`Empty Empire DLL: ${info.dllUrl}`);
+        await writeTextIfChanged(latestPath, dllText);
+    }
+    if (!cachedDll || !checkedAt || !isDeepStrictEqual(previousInfo, versionInfo)) {
+        await writeTextIfChanged(
+            versionPath,
+            JSON.stringify({ ...versionInfo, checkedAt: new Date().toISOString() }, null, 2) + "\n"
+        );
+    }
 
     manifest.empireDll = {
         available: true,
@@ -891,9 +925,10 @@ async function main() {
         );
 
     const mobileOnly = process.argv.includes("--only-e4k");
+    const manifestPath = outputPath("manifest.json");
+    const { updatedAt, ...previousManifest } = await readJsonIfExists(manifestPath, {});
     const manifest = {
-        ...(mobileOnly ? await readJsonIfExists(outputPath("manifest.json"), {}) : {}),
-        updatedAt: new Date().toISOString(),
+        ...(mobileOnly ? previousManifest : {}),
         generatedBy: "GitHub Actions",
         languages: LANGUAGES
     };
@@ -904,7 +939,8 @@ async function main() {
     });
 
     if (!mobileOnly) await updateLanguages({
-        manifest
+        manifest,
+        previousLanguage: previousManifest.language
     });
 
     await updateE4k({
@@ -926,10 +962,12 @@ async function main() {
         release.archivedItemsSha256 = createHash("sha256").update(archive).digest("hex");
     }
 
-    await writeTextIfChanged(
-        outputPath("manifest.json"),
-        JSON.stringify(manifest, null, 2) + "\n"
-    );
+    if (!updatedAt || !isDeepStrictEqual(previousManifest, manifest)) {
+        await writeTextIfChanged(
+            manifestPath,
+            JSON.stringify({ updatedAt: new Date().toISOString(), ...manifest }, null, 2) + "\n"
+        );
+    }
 
     await writeTextIfChanged(
         historyPath,

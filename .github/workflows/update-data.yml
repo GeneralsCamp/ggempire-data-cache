@@ -4,13 +4,18 @@ on:
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
+    inputs:
+      e4k_only:
+        description: Refresh E4K and Preclient data only
+        type: boolean
+        default: false
 
 permissions:
   contents: write
 
 concurrency:
   group: data-cache-writes
-  cancel-in-progress: false
+  queue: max
 
 jobs:
   update:
@@ -18,35 +23,57 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref }}
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
-          node-version: 20
+          node-version: "24"
 
       - name: Install dependencies
-        run: npm install --no-audit --no-fund
+        run: npm ci --no-audit --no-fund
 
       - name: Update data files
-        run: npm run update:data
+        env:
+          E4K_ONLY: ${{ inputs.e4k_only }}
+        run: |
+          if [ "$E4K_ONLY" = "true" ]; then
+            npm run update:data -- --only-e4k
+          else
+            npm run update:data
+          fi
 
       - name: Update shared assets
+        if: inputs.e4k_only != true
         run: npm run update:assets
 
       - name: Update event plans
+        if: inputs.e4k_only != true
         run: npm run update:events
 
       - name: Commit changes if needed
+        id: publish
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@github.com"
 
-          git add package.json package-lock.json public/data/ public/assets/ public/events/
+          git add public/data/ public/assets/ public/events/
 
           if git diff --cached --quiet; then
-            echo "No changes detected."
+            echo "No changes found." | tee -a "$GITHUB_STEP_SUMMARY"
           else
             git commit -m "Update data cache"
             git push
+            echo "published=true" >> "$GITHUB_OUTPUT"
           fi
+
+      - name: Summarize published changes
+        if: steps.publish.outputs.published == 'true'
+        continue-on-error: true
+        run: node scripts/summarize-cache-update.mjs >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Summarize failure
+        if: failure()
+        run: echo "Cache update failed. See the failed step in the run log." >> "$GITHUB_STEP_SUMMARY"

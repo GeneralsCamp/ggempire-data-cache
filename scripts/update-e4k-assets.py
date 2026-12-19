@@ -113,32 +113,37 @@ def safe_image_file(relative):
             selected_asset("/".join(parts[2:])))
 
 
-def reusable_images(output, previous):
-    manifests = [previous]
+def image_fingerprint(output, relative, checked):
+    if relative not in checked:
+        file = output / relative
+        image = file.read_bytes() if file.is_file() else b""
+        checked[relative] = (
+            (hashlib.sha256(image).hexdigest(), zlib.crc32(image), len(image))
+            if image.startswith(PNG_SIGNATURE) else None
+        )
+    return checked[relative]
+
+
+def reusable_images(output, previous, checked):
     images = {}
-    checked = {}
-    for manifest in manifests:
-        for entry in manifest.get("assets", []):
-            relative = entry.get("file", "")
-            if not safe_image_file(relative):
-                continue
-            if relative not in checked:
-                file = output / relative
-                image = file.read_bytes() if file.is_file() else b""
-                digest = hashlib.sha256(image).hexdigest()
-                checked[relative] = (image, digest)
-            image, digest = checked[relative]
-            if not image.startswith(PNG_SIGNATURE) or digest != entry.get("sha256"):
-                continue
-            key = (entry["path"], zlib.crc32(image), len(image))
-            images[key] = {**entry, "crc32": key[1]}
+    for entry in previous.get("assets", []):
+        relative = entry.get("file", "")
+        if not safe_image_file(relative):
+            continue
+        fingerprint = image_fingerprint(output, relative, checked)
+        if fingerprint is None:
+            continue
+        digest, crc, size = fingerprint
+        if digest == entry.get("sha256"):
+            images[(entry["path"], crc, size)] = {"file": relative, "sha256": digest}
     return images
 
 
-def cached_assets_valid(manifest, config, output):
+def cached_assets_valid(manifest, config, output, packages, checked):
     if (manifest.get("schemaVersion") != 2 or
             manifest.get("loaderVersion") != str(config["loaderVersion"]) or
             manifest.get("itemVersion") != str(config["itemVersion"]) or
+            manifest.get("packages") != packages or
             manifest.get("folders") != list(ASSET_FOLDERS) or
             not manifest.get("assets")):
         return False
@@ -146,8 +151,8 @@ def cached_assets_valid(manifest, config, output):
         relative = entry.get("file", "")
         if not safe_image_file(relative):
             return False
-        file = output / relative
-        if not file.is_file() or hashlib.sha256(file.read_bytes()).hexdigest() != entry.get("sha256"):
+        fingerprint = image_fingerprint(output, relative, checked)
+        if fingerprint is None or fingerprint[0] != entry.get("sha256"):
             return False
     return True
 
@@ -158,17 +163,17 @@ def update_assets(config_path, output, open_archive=open_remote_archive):
     loader = str(config["loaderVersion"])
     manifest_path = output / "manifest.json"
     previous = json.loads(manifest_path.read_text(encoding="utf-8")) if manifest_path.exists() else {}
-    if cached_assets_valid(previous, config, output):
+    packages = [f"{base}package_{number}_x768.ggs" for number in range(3)]
+    checked = {}
+    if cached_assets_valid(previous, config, output, packages, checked):
         print(f"E4K assets already verified: {loader} / {config['itemVersion']}")
         return previous
 
-    reuse = reusable_images(output, previous)
-    assets, packages, pending = [], [], {}
+    reuse = reusable_images(output, previous, checked)
+    assets, pending = [], {}
     downloaded, reused = 0, 0
-    for number in range(3):
-        url = f"{base}package_{number}_x768.ggs"
+    for number, url in enumerate(packages):
         print(f"Reading ZIP directory: {url}", flush=True)
-        packages.append(url)
         seen = set()
         with open_archive(url) as package:
             for entry in package.infolist():
