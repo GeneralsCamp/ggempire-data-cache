@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "loaderVersion": "4147041",
-  "itemVersion": "791.RC.02",
+  "loaderVersion": "4147047",
+  "itemVersion": "791.RC.04",
   "resolution": "x768",
   "folders": [
     "Buildings",
@@ -11,9 +11,9 @@
     "WorldmapObjects"
   ],
   "packages": [
-    "https://media-s3.goodgamestudios.com/loader/4147041/itemAssets/package_0_x768.ggs",
-    "https://media-s3.goodgamestudios.com/loader/4147041/itemAssets/package_1_x768.ggs",
-    "https://media-s3.goodgamestudios.com/loader/4147041/itemAssets/package_2_x768.ggs"
+    "https://media-s3.goodgamestudios.com/loader/4147047/itemAssets/package_0_x768.ggs",
+    "https://media-s3.goodgamestudios.com/loader/4147047/itemAssets/package_1_x768.ggs",
+    "https://media-s3.goodgamestudios.com/loader/4147047/itemAssets/package_2_x768.ggs"
   ],
   "count": 3842,
   "bytes": 57841322,
