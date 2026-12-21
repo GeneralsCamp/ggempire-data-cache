@@ -175,7 +175,12 @@ async function writeAtomicallyIfChanged(filePath, content) {
     return true;
 }
 
-export async function updateEvents({ outputPath = OUTPUT_PATH, fetchText = fetchTextWithRetry } = {}) {
+function scheduleDates(events) {
+    return (events || []).map(({ title, dates, dateGroups }) =>
+        JSON.stringify([title, dates, dateGroups])).sort().join("\n");
+}
+
+export async function updateEvents({ outputPath = OUTPUT_PATH, fetchText = fetchTextWithRetry, now = new Date() } = {}) {
     try {
         const [empireHtml, e4kHtml] = await Promise.all([
             fetchText(SOURCES.empire),
@@ -186,10 +191,22 @@ export async function updateEvents({ outputPath = OUTPUT_PATH, fetchText = fetch
         if (!empireEvents.length || !e4kEvents.length) {
             throw new Error(`Parser returned Empire: ${empireEvents.length}, E4K: ${e4kEvents.length} events.`);
         }
+        const previous = await readFile(outputPath, "utf8").then(JSON.parse).catch(error => {
+            if (error.code === "ENOENT" || error instanceof SyntaxError) return {};
+            throw error;
+        });
+        const today = new Intl.DateTimeFormat("sv-SE", {
+            timeZone: "Europe/Berlin", year: "numeric", month: "2-digit", day: "2-digit"
+        }).format(now);
+        const plan = (source, events) => {
+            const stored = previous?.[source];
+            const sameSchedule = stored?.referenceDate && scheduleDates(stored.events) === scheduleDates(events);
+            return { sourceUrl: SOURCES[source], referenceDate: sameSchedule ? stored.referenceDate : today, events };
+        };
         const payload = {
             schemaVersion: 1,
-            empire: { sourceUrl: SOURCES.empire, events: empireEvents },
-            e4k: { sourceUrl: SOURCES.e4k, events: e4kEvents }
+            empire: plan("empire", empireEvents),
+            e4k: plan("e4k", e4kEvents)
         };
         const changed = await writeAtomicallyIfChanged(outputPath, JSON.stringify(payload, null, 2) + "\n");
         console.log(changed ? `Updated event plans: ${outputPath}` : "No change: event plans");
